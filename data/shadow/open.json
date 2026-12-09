@@ -728,760 +728,6 @@
   "verdict": "UNFAVOURABLE"
  },
  {
-  "end_ms": 1796763460081,
-  "hold_days": 1,
-  "id": "1796677060081:MSFT/MSFU:1",
-  "ledger_ts": 1796677060081,
-  "legs": {
-   "MSFTUSDT": {
-    "entry_book_sha256": "7c4d1921e7d87f18758972b48a8c7f83c6589290cf3f367d212836eae0a094de",
-    "entry_book_ts": "1796677044751",
-    "entry_mid": 458.12,
-    "entry_price": 458.42127149977404,
-    "entry_ts": 1796677060081,
-    "qty": 99.75133803784794
-   },
-   "MSFUUSDT": {
-    "entry_book_sha256": "621c1ec1ce4f84c8f7027dcfee225b97073a394d2633f22a2968d1fad2f85799",
-    "entry_book_ts": "1796677044995",
-    "entry_mid": 30.3065,
-    "entry_price": 30.121180411934397,
-    "entry_ts": 1796677060081,
-    "qty": -829.9807530150671
-   }
-  },
-  "pair": "MSFT/MSFU",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SPY/VOO:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SPYUSDT": {
-    "entry_book_sha256": "82400321dfe7e60137eac288be1f2c3a8d86c6194f11dfe0d6d5664a7cb21154",
-    "entry_book_ts": "1796713293952",
-    "entry_mid": 724.545,
-    "entry_price": 724.5255661346116,
-    "entry_ts": 1796713307414,
-    "qty": -25.56053268655817
-   },
-   "VOOUSDT": {
-    "entry_book_sha256": "bbd14d8e64171aec5bcd3e4becc413fda03ebcbfe1d38e242864babb3b0c9b73",
-    "entry_book_ts": "1796713296336",
-    "entry_mid": 666.485,
-    "entry_price": 672.5392670200882,
-    "entry_ts": 1796713307414,
-    "qty": 37.17255069844609
-   }
-  },
-  "pair": "SPY/VOO",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SPY/SP500:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SP500USDT": {
-    "entry_book_sha256": "0f6fd58a1a0f54b69901ffd1837e8a14df95e66599986aa75dbe432a2bc5ab06",
-    "entry_book_ts": "1796713293641",
-    "entry_mid": 7254.75,
-    "entry_price": 7256.497465912114,
-    "entry_ts": 1796713307414,
-    "qty": 3.4451882767739095
-   },
-   "SPYUSDT": {
-    "entry_book_sha256": "82400321dfe7e60137eac288be1f2c3a8d86c6194f11dfe0d6d5664a7cb21154",
-    "entry_book_ts": "1796713293952",
-    "entry_mid": 724.545,
-    "entry_price": 724.5185341373489,
-    "entry_ts": 1796713307414,
-    "qty": -29.263938283159316
-   }
-  },
-  "pair": "SPY/SP500",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:VOO/SP500:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SP500USDT": {
-    "entry_book_sha256": "0f6fd58a1a0f54b69901ffd1837e8a14df95e66599986aa75dbe432a2bc5ab06",
-    "entry_book_ts": "1796713293641",
-    "entry_mid": 7254.75,
-    "entry_price": 7251.838629416745,
-    "entry_ts": 1796713307414,
-    "qty": -3.4474015870387222
-   },
-   "VOOUSDT": {
-    "entry_book_sha256": "bbd14d8e64171aec5bcd3e4becc413fda03ebcbfe1d38e242864babb3b0c9b73",
-    "entry_book_ts": "1796713296336",
-    "entry_mid": 666.485,
-    "entry_price": 670.9787347358451,
-    "entry_ts": 1796713307414,
-    "qty": 8.942274815332567
-   }
-  },
-  "pair": "VOO/SP500",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:QQQ/NDX100:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "NDX100USDT": {
-    "entry_book_sha256": "8f3ad9befe6805955c0428c60ad1b4751f6a05103730d9f9cc4ab5718f735f00",
-    "entry_book_ts": "1796713289777",
-    "entry_mid": 26659.0,
-    "entry_price": 26666.43062632964,
-    "entry_ts": 1796713307414,
-    "qty": 0.9375082983665517
-   },
-   "QQQUSDT": {
-    "entry_book_sha256": "95a437a76c691e338e80cdff795076dbc5329b0fec08acf9faeb81b92c099db8",
-    "entry_book_ts": "1796713291169",
-    "entry_mid": 649.125,
-    "entry_price": 649.0303295405014,
-    "entry_ts": 1796713307414,
-    "qty": -34.8636999611832
-   }
-  },
-  "pair": "QQQ/NDX100",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:QQQ/TQQQ:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "QQQUSDT": {
-    "entry_book_sha256": "95a437a76c691e338e80cdff795076dbc5329b0fec08acf9faeb81b92c099db8",
-    "entry_book_ts": "1796713291169",
-    "entry_mid": 649.125,
-    "entry_price": 649.0099723567639,
-    "entry_ts": 1796713307414,
-    "qty": -106.03310982902424
-   },
-   "TQQQUSDT": {
-    "entry_book_sha256": "6d39892cb75bf1ce27e8f6801e95b1c060c4250242cc6fdfea079e15bad1a31f",
-    "entry_book_ts": "1796713295351",
-    "entry_mid": 48.075,
-    "entry_price": 48.08679895796696,
-    "entry_ts": 1796713307414,
-    "qty": 519.893204408401
-   }
-  },
-  "pair": "QQQ/TQQQ",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:QQQ/SQQQ:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "QQQUSDT": {
-    "entry_book_sha256": "95a437a76c691e338e80cdff795076dbc5329b0fec08acf9faeb81b92c099db8",
-    "entry_book_ts": "1796713291169",
-    "entry_mid": 649.125,
-    "entry_price": 649.0100672490948,
-    "entry_ts": 1796713307414,
-    "qty": -105.03365815667502
-   },
-   "SQQQUSDT": {
-    "entry_book_sha256": "709c873f9f0000c05ed0f5c49220c30a1101efadc8e513dd2567dcb15ffb5a47",
-    "entry_book_ts": "1796713294295",
-    "entry_mid": 45.915,
-    "entry_price": 45.89675545164142,
-    "entry_ts": 1796713307414,
-    "qty": -544.7008128132491
-   }
-  },
-  "pair": "QQQ/SQQQ",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:TQQQ/SQQQ:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SQQQUSDT": {
-    "entry_book_sha256": "709c873f9f0000c05ed0f5c49220c30a1101efadc8e513dd2567dcb15ffb5a47",
-    "entry_book_ts": "1796713294295",
-    "entry_mid": 45.915,
-    "entry_price": 45.89675545164142,
-    "entry_ts": 1796713307414,
-    "qty": -544.7008128132491
-   },
-   "TQQQUSDT": {
-    "entry_book_sha256": "6d39892cb75bf1ce27e8f6801e95b1c060c4250242cc6fdfea079e15bad1a31f",
-    "entry_book_ts": "1796713295351",
-    "entry_mid": 48.075,
-    "entry_price": 48.06013230516694,
-    "entry_ts": 1796713307414,
-    "qty": -507.9166713870913
-   }
-  },
-  "pair": "TQQQ/SQQQ",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SOXX/SMH:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SMHUSDT": {
-    "entry_book_sha256": "e3ab09011ffeaf01a841a8220217f04061c1e5d8d917c3ee95a10fe0c3dc7029",
-    "entry_book_ts": "1796713292266",
-    "entry_mid": 433.395,
-    "entry_price": 431.84644873234026,
-    "entry_ts": 1796713307414,
-    "qty": -57.890947287828865
-   },
-   "SOXXUSDT": {
-    "entry_book_sha256": "e61126f094f8f97bb3ca9dbbb82ffeb9e5cd4f30162ae2a37b4934d18059477c",
-    "entry_book_ts": "1796713293325",
-    "entry_mid": 135.095,
-    "entry_price": 135.1738366457723,
-    "entry_ts": 1796713307414,
-    "qty": 140.3647095645981
-   }
-  },
-  "pair": "SOXX/SMH",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SOXX/SOXL:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SOXLUSDT": {
-    "entry_book_sha256": "942ec938dcc88242922ef80c67263aa1bb452e37e8f1d8e2179948762ee91b83",
-    "entry_book_ts": "1796713292626",
-    "entry_mid": 35.695,
-    "entry_price": 35.68355251175386,
-    "entry_ts": 1796713307414,
-    "qty": -700.6028895739911
-   },
-   "SOXXUSDT": {
-    "entry_book_sha256": "e61126f094f8f97bb3ca9dbbb82ffeb9e5cd4f30162ae2a37b4934d18059477c",
-    "entry_book_ts": "1796713293325",
-    "entry_mid": 135.095,
-    "entry_price": 135.6053253070123,
-    "entry_ts": 1796713307414,
-    "qty": 523.364074732915
-   }
-  },
-  "pair": "SOXX/SOXL",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SOXX/SOXS:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SOXSUSDT": {
-    "entry_book_sha256": "3365577388cd1701964007a944bf078029f0d0360972075e74bcea637d87ba39",
-    "entry_book_ts": "1796713292992",
-    "entry_mid": 48.8125,
-    "entry_price": 48.82614941227175,
-    "entry_ts": 1796713307414,
-    "qty": 512.0207163769628
-   },
-   "SOXXUSDT": {
-    "entry_book_sha256": "e61126f094f8f97bb3ca9dbbb82ffeb9e5cd4f30162ae2a37b4934d18059477c",
-    "entry_book_ts": "1796713293325",
-    "entry_mid": 135.095,
-    "entry_price": 135.68493984392182,
-    "entry_ts": 1796713307414,
-    "qty": 634.4592891130333
-   }
-  },
-  "pair": "SOXX/SOXS",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SMH/SOXL:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SMHUSDT": {
-    "entry_book_sha256": "e3ab09011ffeaf01a841a8220217f04061c1e5d8d917c3ee95a10fe0c3dc7029",
-    "entry_book_ts": "1796713292266",
-    "entry_mid": 433.395,
-    "entry_price": 435.09018412322285,
-    "entry_ts": 1796713307414,
-    "qty": 172.99735627150218
-   },
-   "SOXLUSDT": {
-    "entry_book_sha256": "942ec938dcc88242922ef80c67263aa1bb452e37e8f1d8e2179948762ee91b83",
-    "entry_book_ts": "1796713292626",
-    "entry_mid": 35.695,
-    "entry_price": 35.68355251175386,
-    "entry_ts": 1796713307414,
-    "qty": -700.6028895739911
-   }
-  },
-  "pair": "SMH/SOXL",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SMH/SOXS:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SMHUSDT": {
-    "entry_book_sha256": "e3ab09011ffeaf01a841a8220217f04061c1e5d8d917c3ee95a10fe0c3dc7029",
-    "entry_book_ts": "1796713292266",
-    "entry_mid": 433.395,
-    "entry_price": 430.98206006768663,
-    "entry_ts": 1796713307414,
-    "qty": -210.24242118724575
-   },
-   "SOXSUSDT": {
-    "entry_book_sha256": "3365577388cd1701964007a944bf078029f0d0360972075e74bcea637d87ba39",
-    "entry_book_ts": "1796713292992",
-    "entry_mid": 48.8125,
-    "entry_price": 48.80124113914823,
-    "entry_ts": 1796713307414,
-    "qty": -512.2820530059237
-   }
-  },
-  "pair": "SMH/SOXS",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SOXL/SOXS:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SOXLUSDT": {
-    "entry_book_sha256": "942ec938dcc88242922ef80c67263aa1bb452e37e8f1d8e2179948762ee91b83",
-    "entry_book_ts": "1796713292626",
-    "entry_mid": 35.695,
-    "entry_price": 35.68329829397003,
-    "entry_ts": 1796713307414,
-    "qty": -754.6022345525881
-   },
-   "SOXSUSDT": {
-    "entry_book_sha256": "3365577388cd1701964007a944bf078029f0d0360972075e74bcea637d87ba39",
-    "entry_book_ts": "1796713292992",
-    "entry_mid": 48.8125,
-    "entry_price": 48.80124113914823,
-    "entry_ts": 1796713307414,
-    "qty": -512.2820530059237
-   }
-  },
-  "pair": "SOXL/SOXS",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:XAU/XAUT:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "XAUTUSDT": {
-    "entry_book_sha256": "c1c88182d394d4cd6a08d53643e9a500c3fb83bf66cc4c75c9c331184ae6a82a",
-    "entry_book_ts": "1796713296657",
-    "entry_mid": 3766.255,
-    "entry_price": 3765.575851024543,
-    "entry_ts": 1796713307414,
-    "qty": -6.639090802857673
-   },
-   "XAUUSDT": {
-    "entry_book_sha256": "87b2618342efde91d2acc315925bdb935ba35918ae66591df236064dbca59de2",
-    "entry_book_ts": "1796713297009",
-    "entry_mid": 3791.225,
-    "entry_price": 3791.3878508590506,
-    "entry_ts": 1796713307414,
-    "qty": 6.31329592968959
-   }
-  },
-  "pair": "XAU/XAUT",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:XAU/PAXG:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "PAXGUSDT": {
-    "entry_book_sha256": "88082ead10cb9214f0348cb7507d03ceacd8942e285802a30f02799d986a169b",
-    "entry_book_ts": "1796713290824",
-    "entry_mid": 3766.165,
-    "entry_price": 3765.4503073812775,
-    "entry_ts": 1796713307414,
-    "qty": -6.639312156369026
-   },
-   "XAUUSDT": {
-    "entry_book_sha256": "87b2618342efde91d2acc315925bdb935ba35918ae66591df236064dbca59de2",
-    "entry_book_ts": "1796713297009",
-    "entry_mid": 3791.225,
-    "entry_price": 3791.3887466063998,
-    "entry_ts": 1796713307414,
-    "qty": 6.4503784241010145
-   }
-  },
-  "pair": "XAU/PAXG",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:XAUT/PAXG:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "PAXGUSDT": {
-    "entry_book_sha256": "88082ead10cb9214f0348cb7507d03ceacd8942e285802a30f02799d986a169b",
-    "entry_book_ts": "1796713290824",
-    "entry_mid": 3766.165,
-    "entry_price": 3767.0128500736055,
-    "entry_ts": 1796713307414,
-    "qty": 6.63655819478065
-   },
-   "XAUTUSDT": {
-    "entry_book_sha256": "c1c88182d394d4cd6a08d53643e9a500c3fb83bf66cc4c75c9c331184ae6a82a",
-    "entry_book_ts": "1796713296657",
-    "entry_mid": 3766.255,
-    "entry_price": 3765.571659218543,
-    "entry_ts": 1796713307414,
-    "qty": -6.741534521917125
-   }
-  },
-  "pair": "XAUT/PAXG",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:TSLA/TSLL:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "TSLAUSDT": {
-    "entry_book_sha256": "5195be921633ec7752ae7be3890c02cb4a8d48a990ceb5972daccc0c23964c3c",
-    "entry_book_ts": "1796713295672",
-    "entry_mid": 369.52,
-    "entry_price": 369.390382263225,
-    "entry_ts": 1796713307414,
-    "qty": -129.58816059043525
-   },
-   "TSLLUSDT": {
-    "entry_book_sha256": "e67eab45aac0f973cfc1bdefd5ea316c0b13d1d76d97ec5f4815bac969e6c903",
-    "entry_book_ts": "1796713296006",
-    "entry_mid": 8.882,
-    "entry_price": 8.903101154644776,
-    "entry_ts": 1796713307414,
-    "qty": 2808.010328733311
-   }
-  },
-  "pair": "TSLA/TSLL",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:NVDA/NVDL:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "NVDAUSDT": {
-    "entry_book_sha256": "fd2580e15af3899156c77b82d080aa83a84791bdf73ce3f84fb028201641291b",
-    "entry_book_ts": "1796713290112",
-    "entry_mid": 134.125,
-    "entry_price": 134.10202570963,
-    "entry_ts": 1796713307414,
-    "qty": -345.85069222180283
-   },
-   "NVDLUSDT": {
-    "entry_book_sha256": "9f320b8a4fe9178e1d4bdd0900c5ecd8ee5236715da8162eb11e98fe899dae92",
-    "entry_book_ts": "1796713290455",
-    "entry_mid": 10.7605,
-    "entry_price": 10.794767315910436,
-    "entry_ts": 1796713307414,
-    "qty": 2315.936904276986
-   }
-  },
-  "pair": "NVDA/NVDL",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:AAPL/AAPU:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "AAPLUSDT": {
-    "entry_book_sha256": "95f9d14db6a9e3e876470502a86a408ede0c8f4bcd7ad2c0e8e2c226ff427c44",
-    "entry_book_ts": "1796713285225",
-    "entry_mid": 348.445,
-    "entry_price": 348.19916201694593,
-    "entry_ts": 1796713307414,
-    "qty": -133.92768205019584
-   },
-   "AAPUUSDT": {
-    "entry_book_sha256": "85f8868a44d5f85d432ea25a45d1dcf368f34eb316f3eea8dec673f0338986e2",
-    "entry_book_ts": "1796713285563",
-    "entry_mid": 47.1,
-    "entry_price": 47.52968720657635,
-    "entry_ts": 1796713307414,
-    "qty": 525.987050816125
-   }
-  },
-  "pair": "AAPL/AAPU",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:MSFT/MSFU:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "MSFTUSDT": {
-    "entry_book_sha256": "125bd620909cf8f342bcdffe5305d099c1e786b43df6ed3d241e0fb2b747e83a",
-    "entry_book_ts": "1796713289121",
-    "entry_mid": 461.07,
-    "entry_price": 460.8399872324048,
-    "entry_ts": 1796713307414,
-    "qty": -99.22333493981048
-   },
-   "MSFUUSDT": {
-    "entry_book_sha256": "320268df0b05ad9623fb9fe25f8766359c6ce90f457895179962a56da0105e54",
-    "entry_book_ts": "1796713289462",
-    "entry_mid": 30.5745,
-    "entry_price": 30.732226002755663,
-    "entry_ts": 1796713307414,
-    "qty": 813.4783337125767
-   }
-  },
-  "pair": "MSFT/MSFU",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:AMZN/AMZU:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "AMZNUSDT": {
-    "entry_book_sha256": "960eebec68b81ba6a8f324f5ee81e0097563677552c56a7fd11ef88ee7336e9a",
-    "entry_book_ts": "1796713285946",
-    "entry_mid": 256.64,
-    "entry_price": 256.4183656802825,
-    "entry_ts": 1796713307414,
-    "qty": -175.3664995768496
-   },
-   "AMZUUSDT": {
-    "entry_book_sha256": "7dbfdf09e7a8ab075aa4b76ccdc4a77c9ea1b2a1bc7da02b7818dbbb6472b919",
-    "entry_book_ts": "1796713286335",
-    "entry_mid": 34.337,
-    "entry_price": 34.50192505280368,
-    "entry_ts": 1796713307414,
-    "qty": 724.597249624147
-   }
-  },
-  "pair": "AMZN/AMZU",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:META/METU:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "METAUSDT": {
-    "entry_book_sha256": "71902d418ad6fcbd830117156c8a8552d751a69de9764e94d845c28f54f2f1d4",
-    "entry_book_ts": "1796713287691",
-    "entry_mid": 657.745,
-    "entry_price": 658.4787454099647,
-    "entry_ts": 1796713307414,
-    "qty": 68.53406499436083
-   },
-   "METUUSDT": {
-    "entry_book_sha256": "aa975bb83229590552fc87906e84b00cf303c44af2debfb0f7dddde746a088a1",
-    "entry_book_ts": "1796713288049",
-    "entry_mid": 23.7735,
-    "entry_price": 23.58305872286193,
-    "entry_ts": 1796713307414,
-    "qty": -1060.0830152606309
-   }
-  },
-  "pair": "META/METU",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:GOOGL/GGLL:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "GGLLUSDT": {
-    "entry_book_sha256": "3ae2e7be004624d0f02e990ccf6552936950d1387ee911ba4cfec36b31b5b7a8",
-    "entry_book_ts": "1796713286994",
-    "entry_mid": 66.255,
-    "entry_price": 66.62153243098118,
-    "entry_ts": 1796713307414,
-    "qty": 375.25405207242255
-   },
-   "GOOGLUSDT": {
-    "entry_book_sha256": "2bd5f79324f44373b9451bb44a2ca5d9c0051890666ad193323be949c9379163",
-    "entry_book_ts": "1796713287352",
-    "entry_mid": 289.625,
-    "entry_price": 289.5319373516143,
-    "entry_ts": 1796713307414,
-    "qty": -158.24324560955685
-   }
-  },
-  "pair": "GOOGL/GGLL",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:TENCENT/TENCENTHKD:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "TENCENTHKDUSDT": {
-    "entry_book_sha256": "a688a596f2530c200e8dd3b3805fcdd2cd6318cba98f923e16337572c0d8930d",
-    "entry_book_ts": "1796713294655",
-    "entry_mid": 350.4,
-    "entry_price": 352.4684102046786,
-    "entry_ts": 1796713307414,
-    "qty": 70.92834216116697
-   },
-   "TENCENTUSDT": {
-    "entry_book_sha256": "1dcb65e5c0f68cf47965699581051dd7632f104555e210bba27e7b4d5576115b",
-    "entry_book_ts": "1796713295011",
-    "entry_mid": 44.735,
-    "entry_price": 44.613547999647594,
-    "entry_ts": 1796713307414,
-    "qty": -434.562422592797
-   }
-  },
-  "pair": "TENCENT/TENCENTHKD",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:XIAOMI/XIAOMIHKD:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "XIAOMIHKDUSDT": {
-    "entry_book_sha256": "be0b22c7deb95ae31636387d52eb04bce94cfa8360983bdbe217fb4589eff5f0",
-    "entry_book_ts": "1796713297345",
-    "entry_mid": 24.967,
-    "entry_price": 24.85019858573506,
-    "entry_ts": 1796713307414,
-    "qty": -1006.0281777527094
-   },
-   "XIAOMIUSDT": {
-    "entry_book_sha256": "8139977e3cb4e12271c19371911b575db3f6a4d13dd92e83f435e644e51ff348",
-    "entry_book_ts": "1796713297679",
-    "entry_mid": 3.18855,
-    "entry_price": 3.19594379227066,
-    "entry_ts": 1796713307414,
-    "qty": 6527.198191542376
-   }
-  },
-  "pair": "XIAOMI/XIAOMIHKD",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:ZHIPU/ZHIPUHKD:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "ZHIPUHKDUSDT": {
-    "entry_book_sha256": "aff8a56210bdd5de095133376861f5736fdd183b44cdc8b6e4ef82311c11bb8b",
-    "entry_book_ts": "1796713298033",
-    "entry_mid": 385.62,
-    "entry_price": 386.9584169702044,
-    "entry_ts": 1796713307414,
-    "qty": 64.60642514444902
-   },
-   "ZHIPUUSDT": {
-    "entry_book_sha256": "554f87ce7838f34f181c71995aeaafe991a7c835006064ea23a67b597478550f",
-    "entry_book_ts": "1796713298348",
-    "entry_mid": 49.205,
-    "entry_price": 49.127106852761564,
-    "entry_ts": 1796713307414,
-    "qty": -451.0150594763719
-   }
-  },
-  "pair": "ZHIPU/ZHIPUHKD",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:MINIMAX/MINIMAXHKD:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "MINIMAXHKDUSDT": {
-    "entry_book_sha256": "14ef49d5cc4a9da7ace74e90a06d4728a237d2f2e77b7c00d1185b040e7dd8b3",
-    "entry_book_ts": "1796713288390",
-    "entry_mid": 167.39499999999998,
-    "entry_price": 168.49153855095184,
-    "entry_ts": 1796713307414,
-    "qty": 148.37540338822416
-   },
-   "MINIMAXUSDT": {
-    "entry_book_sha256": "fffd91fa9189919ff2c4fe04ec28fc3e70ebfdc08be6de5faf47c25258130c13",
-    "entry_book_ts": "1796713288775",
-    "entry_mid": 21.3685,
-    "entry_price": 21.314895176357883,
-    "entry_ts": 1796713307414,
-    "qty": -1058.8935675226846
-   }
-  },
-  "pair": "MINIMAX/MINIMAXHKD",
-  "verdict": "UNFAVOURABLE"
- },
- {
-  "end_ms": 1796799707414,
-  "hold_days": 1,
-  "id": "1796713307414:SHEIN/SHEINHKD:1",
-  "ledger_ts": 1796713307414,
-  "legs": {
-   "SHEINHKDUSDT": {
-    "entry_book_sha256": "922a9f47b01594f012445d4628a8dad1a93823cb7cf1b56547f2a4f901e2c2b3",
-    "entry_book_ts": "1796713291500",
-    "entry_mid": 31.560000000000002,
-    "entry_price": 31.826573313886183,
-    "entry_ts": 1796713307414,
-    "qty": 785.5071217827998
-   },
-   "SHEINUSDT": {
-    "entry_book_sha256": "a3c7117098d57a17cefb8b96e854c4fd6e8b2d0973f5ffd7c0a58a7bd0e6c676",
-    "entry_book_ts": "1796713291894",
-    "entry_mid": 4.022,
-    "entry_price": 4.00124054981111,
-    "entry_ts": 1796713307414,
-    "qty": -5544.408401571402
-   }
-  },
-  "pair": "SHEIN/SHEINHKD",
-  "verdict": "UNFAVOURABLE"
- },
- {
   "end_ms": 1796972507414,
   "hold_days": 3,
   "id": "1796713307414:SPY/VOO:3",
@@ -3634,6 +2880,1410 @@
     "entry_price": 4.081427705264155,
     "entry_ts": 1796789794729,
     "qty": -5432.566380577132
+   }
+  },
+  "pair": "SHEIN/SHEINHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SPY/VOO:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SPYUSDT": {
+    "entry_book_sha256": "c6b863abe9ea260a6c930675871a7533807d70ba7ee55dfaf2c49c026b5eeb6c",
+    "entry_book_ts": "1796840236070",
+    "entry_mid": 722.975,
+    "entry_price": 722.9232477020743,
+    "entry_ts": 1796840248869,
+    "qty": -25.679695393876848
+   },
+   "VOOUSDT": {
+    "entry_book_sha256": "b22dc8b1f694a0fbc7de14e095e3edb7c11e8986abd8c4564332fd696cf31a64",
+    "entry_book_ts": "1796840238349",
+    "entry_mid": 664.36,
+    "entry_price": 667.7266774023535,
+    "entry_ts": 1796840248869,
+    "qty": 37.44046905128473
+   }
+  },
+  "pair": "SPY/VOO",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SPY/SP500:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SP500USDT": {
+    "entry_book_sha256": "7d496e3eb1d71b63f44737017f728b8cfc9fa501c224710771165066c3566592",
+    "entry_book_ts": "1796840235735",
+    "entry_mid": 7236.8,
+    "entry_price": 7239.605887228439,
+    "entry_ts": 1796840248869,
+    "qty": 3.4532266520340693
+   },
+   "SPYUSDT": {
+    "entry_book_sha256": "c6b863abe9ea260a6c930675871a7533807d70ba7ee55dfaf2c49c026b5eeb6c",
+    "entry_book_ts": "1796840236070",
+    "entry_mid": 722.975,
+    "entry_price": 722.9228458509032,
+    "entry_ts": 1796840248869,
+    "qty": -29.305821997226147
+   }
+  },
+  "pair": "SPY/SP500",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:VOO/SP500:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SP500USDT": {
+    "entry_book_sha256": "7d496e3eb1d71b63f44737017f728b8cfc9fa501c224710771165066c3566592",
+    "entry_book_ts": "1796840235735",
+    "entry_mid": 7236.8,
+    "entry_price": 7234.34222974213,
+    "entry_ts": 1796840248869,
+    "qty": -3.4557391959173502
+   },
+   "VOOUSDT": {
+    "entry_book_sha256": "b22dc8b1f694a0fbc7de14e095e3edb7c11e8986abd8c4564332fd696cf31a64",
+    "entry_book_ts": "1796840238349",
+    "entry_mid": 664.36,
+    "entry_price": 666.678172853195,
+    "entry_ts": 1796840248869,
+    "qty": 8.928746671524111
+   }
+  },
+  "pair": "VOO/SP500",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:QQQ/NDX100:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "NDX100USDT": {
+    "entry_book_sha256": "a8c0941077fb7a35e8883372a5d4ce4944e064d09f6e7d6fa1e0b56d4cbddb90",
+    "entry_book_ts": "1796840232112",
+    "entry_mid": 26722.5,
+    "entry_price": 26731.06624961768,
+    "entry_ts": 1796840248869,
+    "qty": 0.9352414066295451
+   },
+   "QQQUSDT": {
+    "entry_book_sha256": "d882cd4ebabe493bc752d57e6a060b53a5aafc46a2a51ad36ba08fd1506a2ff8",
+    "entry_book_ts": "1796840233409",
+    "entry_mid": 650.945,
+    "entry_price": 650.9223261050894,
+    "entry_ts": 1796840248869,
+    "qty": -34.779940140935885
+   }
+  },
+  "pair": "QQQ/NDX100",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:QQQ/TQQQ:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "QQQUSDT": {
+    "entry_book_sha256": "d882cd4ebabe493bc752d57e6a060b53a5aafc46a2a51ad36ba08fd1506a2ff8",
+    "entry_book_ts": "1796840233409",
+    "entry_mid": 650.945,
+    "entry_price": 650.885111892316,
+    "entry_ts": 1796840248869,
+    "qty": -105.77043147045202
+   },
+   "TQQQUSDT": {
+    "entry_book_sha256": "77573e2223533fc91a9833c03eb37fb406f791bbc916ffec9a3f262f5388e878",
+    "entry_book_ts": "1796840237379",
+    "entry_mid": 48.435,
+    "entry_price": 48.44614407450082,
+    "entry_ts": 1796840248869,
+    "qty": 516.0369411764706
+   }
+  },
+  "pair": "QQQ/TQQQ",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:QQQ/SQQQ:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "QQQUSDT": {
+    "entry_book_sha256": "d882cd4ebabe493bc752d57e6a060b53a5aafc46a2a51ad36ba08fd1506a2ff8",
+    "entry_book_ts": "1796840233409",
+    "entry_mid": 650.945,
+    "entry_price": 650.885429598764,
+    "entry_ts": 1796840248869,
+    "qty": -104.82196043892546
+   },
+   "SQQQUSDT": {
+    "entry_book_sha256": "b4a101d66373909512916c79a56c413c696a5952a495c53ec347efbe896c7c1d",
+    "entry_book_ts": "1796840236385",
+    "entry_mid": 45.555,
+    "entry_price": 45.53356499541491,
+    "entry_ts": 1796840248869,
+    "qty": -549.0455228471002
+   }
+  },
+  "pair": "QQQ/SQQQ",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:TQQQ/SQQQ:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SQQQUSDT": {
+    "entry_book_sha256": "b4a101d66373909512916c79a56c413c696a5952a495c53ec347efbe896c7c1d",
+    "entry_book_ts": "1796840236385",
+    "entry_mid": 45.555,
+    "entry_price": 45.53356499541491,
+    "entry_ts": 1796840248869,
+    "qty": -549.0455228471002
+   },
+   "TQQQUSDT": {
+    "entry_book_sha256": "77573e2223533fc91a9833c03eb37fb406f791bbc916ffec9a3f262f5388e878",
+    "entry_book_ts": "1796840237379",
+    "entry_mid": 48.435,
+    "entry_price": 48.423154879516,
+    "entry_ts": 1796840248869,
+    "qty": -504.36157448573977
+   }
+  },
+  "pair": "TQQQ/SQQQ",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SOXX/SMH:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SMHUSDT": {
+    "entry_book_sha256": "08a5d39bd08d5be494e685644fb0582bcfa7dbdc7a6995ce4b0bcc67178685ef",
+    "entry_book_ts": "1796840234375",
+    "entry_mid": 430.365,
+    "entry_price": 429.5284264212077,
+    "entry_ts": 1796840248869,
+    "qty": -58.20336551016601
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "aa8c0a3e73262d55c52bf6dbfadffac67a2008fcd5e3d1969e71db365b49c01f",
+    "entry_book_ts": "1796840235407",
+    "entry_mid": 133.725,
+    "entry_price": 133.83957525897407,
+    "entry_ts": 1796840248869,
+    "qty": 141.63285432302962
+   }
+  },
+  "pair": "SOXX/SMH",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SOXX/SOXL:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SOXLUSDT": {
+    "entry_book_sha256": "42d1cb90a9870c3c548555614e702d1b8b2c0cd287ef499cad0efc5406d40ce0",
+    "entry_book_ts": "1796840234736",
+    "entry_mid": 34.595,
+    "entry_price": 34.59,
+    "entry_ts": 1796840248869,
+    "qty": -722.7522405319456
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "aa8c0a3e73262d55c52bf6dbfadffac67a2008fcd5e3d1969e71db365b49c01f",
+    "entry_book_ts": "1796840235407",
+    "entry_mid": 133.725,
+    "entry_price": 134.1560379612097,
+    "entry_ts": 1796840248869,
+    "qty": 528.7872014194483
+   }
+  },
+  "pair": "SOXX/SOXL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SOXX/SOXS:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SOXSUSDT": {
+    "entry_book_sha256": "9e645117e837b9fbd77d9c1e1326f3c028494eeef48ee0d646d94a7f1af20a2d",
+    "entry_book_ts": "1796840235086",
+    "entry_mid": 50.3635,
+    "entry_price": 50.39265617421565,
+    "entry_ts": 1796840248869,
+    "qty": 496.1040337618028
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "aa8c0a3e73262d55c52bf6dbfadffac67a2008fcd5e3d1969e71db365b49c01f",
+    "entry_book_ts": "1796840235407",
+    "entry_mid": 133.725,
+    "entry_price": 134.23019981792183,
+    "entry_ts": 1796840248869,
+    "qty": 640.8964645704671
+   }
+  },
+  "pair": "SOXX/SOXS",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SMH/SOXL:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SMHUSDT": {
+    "entry_book_sha256": "08a5d39bd08d5be494e685644fb0582bcfa7dbdc7a6995ce4b0bcc67178685ef",
+    "entry_book_ts": "1796840234375",
+    "entry_mid": 430.365,
+    "entry_price": 432.4963461458035,
+    "entry_ts": 1796840248869,
+    "qty": 174.02493568587943
+   },
+   "SOXLUSDT": {
+    "entry_book_sha256": "42d1cb90a9870c3c548555614e702d1b8b2c0cd287ef499cad0efc5406d40ce0",
+    "entry_book_ts": "1796840234736",
+    "entry_mid": 34.595,
+    "entry_price": 34.59,
+    "entry_ts": 1796840248869,
+    "qty": -722.7522405319456
+   }
+  },
+  "pair": "SMH/SOXL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SMH/SOXS:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SMHUSDT": {
+    "entry_book_sha256": "08a5d39bd08d5be494e685644fb0582bcfa7dbdc7a6995ce4b0bcc67178685ef",
+    "entry_book_ts": "1796840234375",
+    "entry_mid": 430.365,
+    "entry_price": 428.1500303093911,
+    "entry_ts": 1796840248869,
+    "qty": -211.5677467242457
+   },
+   "SOXSUSDT": {
+    "entry_book_sha256": "9e645117e837b9fbd77d9c1e1326f3c028494eeef48ee0d646d94a7f1af20a2d",
+    "entry_book_ts": "1796840235086",
+    "entry_mid": 50.3635,
+    "entry_price": 50.334556001709906,
+    "entry_ts": 1796840248869,
+    "qty": -496.676676737761
+   }
+  },
+  "pair": "SMH/SOXS",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SOXL/SOXS:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SOXLUSDT": {
+    "entry_book_sha256": "42d1cb90a9870c3c548555614e702d1b8b2c0cd287ef499cad0efc5406d40ce0",
+    "entry_book_ts": "1796840234736",
+    "entry_mid": 34.595,
+    "entry_price": 34.59,
+    "entry_ts": 1796840248869,
+    "qty": -778.6089508169249
+   },
+   "SOXSUSDT": {
+    "entry_book_sha256": "9e645117e837b9fbd77d9c1e1326f3c028494eeef48ee0d646d94a7f1af20a2d",
+    "entry_book_ts": "1796840235086",
+    "entry_mid": 50.3635,
+    "entry_price": 50.334556001709906,
+    "entry_ts": 1796840248869,
+    "qty": -496.676676737761
+   }
+  },
+  "pair": "SOXL/SOXS",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:XAU/XAUT:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "XAUTUSDT": {
+    "entry_book_sha256": "24c6242c4f6ba1c7e0eb8570d4b46adf4b1e7e72c44ff6cedaa6403654c37d4b",
+    "entry_book_ts": "1796840238669",
+    "entry_mid": 3757.915,
+    "entry_price": 3758.649650930936,
+    "entry_ts": 1796840248869,
+    "qty": 6.651324896378156
+   },
+   "XAUUSDT": {
+    "entry_book_sha256": "afe9a397638d0f3c5e50ee8e1d3daa3d39f69f8210a13ba1f454e8293c5cc25a",
+    "entry_book_ts": "1796840238989",
+    "entry_mid": 3778.965,
+    "entry_price": 3778.956245582671,
+    "entry_ts": 1796840248869,
+    "qty": -6.3340295073218655
+   }
+  },
+  "pair": "XAU/XAUT",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:XAU/PAXG:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "PAXGUSDT": {
+    "entry_book_sha256": "2872da16b18e095581f2bb8593c9b8615aea6d53facbc269ea092ed4204cf3b3",
+    "entry_book_ts": "1796840233091",
+    "entry_mid": 3753.315,
+    "entry_price": 3753.9548847650085,
+    "entry_ts": 1796840248869,
+    "qty": 6.659643167652229
+   },
+   "XAUUSDT": {
+    "entry_book_sha256": "afe9a397638d0f3c5e50ee8e1d3daa3d39f69f8210a13ba1f454e8293c5cc25a",
+    "entry_book_ts": "1796840238989",
+    "entry_mid": 3778.965,
+    "entry_price": 3778.955902777129,
+    "entry_ts": 1796840248869,
+    "qty": -6.4705679495104045
+   }
+  },
+  "pair": "XAU/PAXG",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:XAUT/PAXG:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "PAXGUSDT": {
+    "entry_book_sha256": "2872da16b18e095581f2bb8593c9b8615aea6d53facbc269ea092ed4204cf3b3",
+    "entry_book_ts": "1796840233091",
+    "entry_mid": 3753.315,
+    "entry_price": 3753.9548847650085,
+    "entry_ts": 1796840248869,
+    "qty": 6.659643167652229
+   },
+   "XAUTUSDT": {
+    "entry_book_sha256": "24c6242c4f6ba1c7e0eb8570d4b46adf4b1e7e72c44ff6cedaa6403654c37d4b",
+    "entry_book_ts": "1796840238669",
+    "entry_mid": 3757.915,
+    "entry_price": 3756.9371327437766,
+    "entry_ts": 1796840248869,
+    "qty": -6.755607347181963
+   }
+  },
+  "pair": "XAUT/PAXG",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:TSLA/TSLL:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "TSLAUSDT": {
+    "entry_book_sha256": "29bdb6fe74ae242dba78e085733ee2f6567c3d881ff492fff899316b84f95296",
+    "entry_book_ts": "1796840237698",
+    "entry_mid": 355.59000000000003,
+    "entry_price": 355.47764050947876,
+    "entry_ts": 1796840248869,
+    "qty": -134.74232351499353
+   },
+   "TSLLUSDT": {
+    "entry_book_sha256": "7d8100097fe19f25d85c41e1628801842e8a1057cf54e5b4a487ff65fcfbeb13",
+    "entry_book_ts": "1796840238029",
+    "entry_mid": 8.2095,
+    "entry_price": 8.276564983013815,
+    "entry_ts": 1796840248869,
+    "qty": 3020.576779292868
+   }
+  },
+  "pair": "TSLA/TSLL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:NVDA/NVDL:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "NVDAUSDT": {
+    "entry_book_sha256": "65eccb4992d00bd4154612a2720326694b967087d5f392f7bb44378bb3c668fc",
+    "entry_book_ts": "1796840232440",
+    "entry_mid": 132.385,
+    "entry_price": 132.34647993615857,
+    "entry_ts": 1796840248869,
+    "qty": -350.12690626588204
+   },
+   "NVDLUSDT": {
+    "entry_book_sha256": "9442206ec8dde38ac1aae88c3ba54f6219d8921ae2df696089cbd845c245f736",
+    "entry_book_ts": "1796840232770",
+    "entry_mid": 10.489,
+    "entry_price": 10.523128423622135,
+    "entry_ts": 1796840248869,
+    "qty": 2375.719367244482
+   }
+  },
+  "pair": "NVDA/NVDL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:AAPL/AAPU:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "AAPLUSDT": {
+    "entry_book_sha256": "5386d115fa2e6c2a1f9d2fa53bc8283c5222c1086de9880fa17ea2e6014d565d",
+    "entry_book_ts": "1796840227957",
+    "entry_mid": 351.15,
+    "entry_price": 350.8930464268423,
+    "entry_ts": 1796840248869,
+    "qty": -132.72599969906832
+   },
+   "AAPUUSDT": {
+    "entry_book_sha256": "c7f8d468e4a9e819ef39b887c383db3b1f700f8a3480bb12edc275d4fdc71667",
+    "entry_book_ts": "1796840228287",
+    "entry_mid": 47.7935,
+    "entry_price": 47.84784096996721,
+    "entry_ts": 1796840248869,
+    "qty": 522.4896148541336
+   }
+  },
+  "pair": "AAPL/AAPU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:MSFT/MSFU:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "MSFTUSDT": {
+    "entry_book_sha256": "0197ff45855c20eb9eb8cec010230faf9fd58571681521964209de60874da72e",
+    "entry_book_ts": "1796840231466",
+    "entry_mid": 458.875,
+    "entry_price": 458.6064385926491,
+    "entry_ts": 1796840248869,
+    "qty": -99.75986844341479
+   },
+   "MSFUUSDT": {
+    "entry_book_sha256": "dd61388b0ef357dd913bf93924076b357071799b401f2021b473272d53e4d2c1",
+    "entry_book_ts": "1796840231789",
+    "entry_mid": 30.2885,
+    "entry_price": 30.458640127877125,
+    "entry_ts": 1796840248869,
+    "qty": 820.7851662136048
+   }
+  },
+  "pair": "MSFT/MSFU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:AMZN/AMZU:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "AMZNUSDT": {
+    "entry_book_sha256": "ce39cdb8043d33ebbd0d8209d9a89fd2c835a4d0759240dccf07973c8e36fcbd",
+    "entry_book_ts": "1796840228605",
+    "entry_mid": 258.525,
+    "entry_price": 258.3468918136084,
+    "entry_ts": 1796840248869,
+    "qty": -174.3067364129768
+   },
+   "AMZUUSDT": {
+    "entry_book_sha256": "6084f9def1af3bb6942d4162b5e52b958c2e82a476e3d82d0ef12e673cfbfa82",
+    "entry_book_ts": "1796840228916",
+    "entry_mid": 34.8605,
+    "entry_price": 35.010795251231414,
+    "entry_ts": 1796840248869,
+    "qty": 714.0654709670066
+   }
+  },
+  "pair": "AMZN/AMZU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:META/METU:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "METAUSDT": {
+    "entry_book_sha256": "6456697a9b0e7bd57baa92c1ed9705f355a2cce94307b83ad76a79739aaa6e1f",
+    "entry_book_ts": "1796840230201",
+    "entry_mid": 648.685,
+    "entry_price": 648.0789470646422,
+    "entry_ts": 1796840248869,
+    "qty": -69.86139884244133
+   },
+   "METUUSDT": {
+    "entry_book_sha256": "ab9731b27f0706a74f400685775ede6bdd059c6e992d33a8adcf4f8a7002288c",
+    "entry_book_ts": "1796840230514",
+    "entry_mid": 23.191499999999998,
+    "entry_price": 23.29712826964604,
+    "entry_ts": 1796840248869,
+    "qty": 1073.093632427334
+   }
+  },
+  "pair": "META/METU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:GOOGL/GGLL:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "GGLLUSDT": {
+    "entry_book_sha256": "be41298a3b8306bee1984e7c3639028d6740e4bbddd65518fd2d4f22e88119bf",
+    "entry_book_ts": "1796840229533",
+    "entry_mid": 62.535,
+    "entry_price": 63.01839513438373,
+    "entry_ts": 1796840248869,
+    "qty": 396.7095630837423
+   },
+   "GOOGLUSDT": {
+    "entry_book_sha256": "ebb1f57de09cf395dd1923c2b964fef65fb42d8042ec0642e2313daeca11810b",
+    "entry_book_ts": "1796840229852",
+    "entry_mid": 281.46000000000004,
+    "entry_price": 281.3408553117977,
+    "entry_ts": 1796840248869,
+    "qty": -163.03513744997795
+   }
+  },
+  "pair": "GOOGL/GGLL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:TENCENT/TENCENTHKD:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "TENCENTHKDUSDT": {
+    "entry_book_sha256": "3b44b798acb5e2fae1d0f70e4bd10eac20c59f30d8bf696d7ee1a5edf8ab913a",
+    "entry_book_ts": "1796840236696",
+    "entry_mid": 348.985,
+    "entry_price": 351.58708660122284,
+    "entry_ts": 1796840248869,
+    "qty": 71.1061382875973
+   },
+   "TENCENTUSDT": {
+    "entry_book_sha256": "50017b04dabcd245b23ec4c42a7e2f8d9028e173b13c4fb3aad9889982c82025",
+    "entry_book_ts": "1796840237014",
+    "entry_mid": 44.620000000000005,
+    "entry_price": 44.49739163499535,
+    "entry_ts": 1796840248869,
+    "qty": -436.5317005576339
+   }
+  },
+  "pair": "TENCENT/TENCENTHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:XIAOMI/XIAOMIHKD:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "XIAOMIHKDUSDT": {
+    "entry_book_sha256": "7c9e4d29566cb0d102335ad2aac22adc81b05c8763ae84408e2bc6d1cb2cdc75",
+    "entry_book_ts": "1796840239320",
+    "entry_mid": 24.6985,
+    "entry_price": 24.530690652303992,
+    "entry_ts": 1796840248869,
+    "qty": -1019.1315179155761
+   },
+   "XIAOMIUSDT": {
+    "entry_book_sha256": "4e93c13774f292f60c77b97edcccf96391ac412ea89906137e661105c42c5d21",
+    "entry_book_ts": "1796840239646",
+    "entry_mid": 3.14995,
+    "entry_price": 3.1567029335055072,
+    "entry_ts": 1796840248869,
+    "qty": 6633.313911288004
+   }
+  },
+  "pair": "XIAOMI/XIAOMIHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:MINIMAX/MINIMAXHKD:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "MINIMAXHKDUSDT": {
+    "entry_book_sha256": "9219d754835b0463dd0ba37c4f62e9a6534f83466fef36ac29d3e156e9e6ccd3",
+    "entry_book_ts": "1796840230833",
+    "entry_mid": 181.20999999999998,
+    "entry_price": 182.3462217293369,
+    "entry_ts": 1796840248869,
+    "qty": 137.10182620130405
+   },
+   "MINIMAXUSDT": {
+    "entry_book_sha256": "05722aa2405ff9ce524d9db7986595118853619995d7661bfd5dcf46cf0108d1",
+    "entry_book_ts": "1796840231144",
+    "entry_mid": 23.1435,
+    "entry_price": 23.121093717758743,
+    "entry_ts": 1796840248869,
+    "qty": -975.954512131019
+   }
+  },
+  "pair": "MINIMAX/MINIMAXHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1796926648869,
+  "hold_days": 1,
+  "id": "1796840248869:SHEIN/SHEINHKD:1",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SHEINHKDUSDT": {
+    "entry_book_sha256": "66d34ead58f29c540319f8635d5b645f72c8bb512ed37ef8b0f88917b8ab9bd9",
+    "entry_book_ts": "1796840233735",
+    "entry_mid": 32.15,
+    "entry_price": 32.30390969473153,
+    "entry_ts": 1796840248869,
+    "qty": 773.9001327160493
+   },
+   "SHEINUSDT": {
+    "entry_book_sha256": "4a27addab964cae12e47f6437c92a1ea4a02600c111c8e02f8cd3139ac1861ca",
+    "entry_book_ts": "1796840234068",
+    "entry_mid": 4.108499999999999,
+    "entry_price": 4.088397477789848,
+    "entry_ts": 1796840248869,
+    "qty": -5423.430748094813
+   }
+  },
+  "pair": "SHEIN/SHEINHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SPY/VOO:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SPYUSDT": {
+    "entry_book_sha256": "c6b863abe9ea260a6c930675871a7533807d70ba7ee55dfaf2c49c026b5eeb6c",
+    "entry_book_ts": "1796840236070",
+    "entry_mid": 722.975,
+    "entry_price": 722.9232477020743,
+    "entry_ts": 1796840248869,
+    "qty": -25.679695393876848
+   },
+   "VOOUSDT": {
+    "entry_book_sha256": "b22dc8b1f694a0fbc7de14e095e3edb7c11e8986abd8c4564332fd696cf31a64",
+    "entry_book_ts": "1796840238349",
+    "entry_mid": 664.36,
+    "entry_price": 667.7266774023535,
+    "entry_ts": 1796840248869,
+    "qty": 37.44046905128473
+   }
+  },
+  "pair": "SPY/VOO",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SPY/SP500:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SP500USDT": {
+    "entry_book_sha256": "7d496e3eb1d71b63f44737017f728b8cfc9fa501c224710771165066c3566592",
+    "entry_book_ts": "1796840235735",
+    "entry_mid": 7236.8,
+    "entry_price": 7239.605887228439,
+    "entry_ts": 1796840248869,
+    "qty": 3.4532266520340693
+   },
+   "SPYUSDT": {
+    "entry_book_sha256": "c6b863abe9ea260a6c930675871a7533807d70ba7ee55dfaf2c49c026b5eeb6c",
+    "entry_book_ts": "1796840236070",
+    "entry_mid": 722.975,
+    "entry_price": 722.9228458509032,
+    "entry_ts": 1796840248869,
+    "qty": -29.305821997226147
+   }
+  },
+  "pair": "SPY/SP500",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:VOO/SP500:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SP500USDT": {
+    "entry_book_sha256": "7d496e3eb1d71b63f44737017f728b8cfc9fa501c224710771165066c3566592",
+    "entry_book_ts": "1796840235735",
+    "entry_mid": 7236.8,
+    "entry_price": 7234.34222974213,
+    "entry_ts": 1796840248869,
+    "qty": -3.4557391959173502
+   },
+   "VOOUSDT": {
+    "entry_book_sha256": "b22dc8b1f694a0fbc7de14e095e3edb7c11e8986abd8c4564332fd696cf31a64",
+    "entry_book_ts": "1796840238349",
+    "entry_mid": 664.36,
+    "entry_price": 666.678172853195,
+    "entry_ts": 1796840248869,
+    "qty": 8.928746671524111
+   }
+  },
+  "pair": "VOO/SP500",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:QQQ/NDX100:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "NDX100USDT": {
+    "entry_book_sha256": "a8c0941077fb7a35e8883372a5d4ce4944e064d09f6e7d6fa1e0b56d4cbddb90",
+    "entry_book_ts": "1796840232112",
+    "entry_mid": 26722.5,
+    "entry_price": 26731.06624961768,
+    "entry_ts": 1796840248869,
+    "qty": 0.9352414066295451
+   },
+   "QQQUSDT": {
+    "entry_book_sha256": "d882cd4ebabe493bc752d57e6a060b53a5aafc46a2a51ad36ba08fd1506a2ff8",
+    "entry_book_ts": "1796840233409",
+    "entry_mid": 650.945,
+    "entry_price": 650.9223261050894,
+    "entry_ts": 1796840248869,
+    "qty": -34.779940140935885
+   }
+  },
+  "pair": "QQQ/NDX100",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:QQQ/TQQQ:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "QQQUSDT": {
+    "entry_book_sha256": "d882cd4ebabe493bc752d57e6a060b53a5aafc46a2a51ad36ba08fd1506a2ff8",
+    "entry_book_ts": "1796840233409",
+    "entry_mid": 650.945,
+    "entry_price": 650.885111892316,
+    "entry_ts": 1796840248869,
+    "qty": -105.77043147045202
+   },
+   "TQQQUSDT": {
+    "entry_book_sha256": "77573e2223533fc91a9833c03eb37fb406f791bbc916ffec9a3f262f5388e878",
+    "entry_book_ts": "1796840237379",
+    "entry_mid": 48.435,
+    "entry_price": 48.44614407450082,
+    "entry_ts": 1796840248869,
+    "qty": 516.0369411764706
+   }
+  },
+  "pair": "QQQ/TQQQ",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:QQQ/SQQQ:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "QQQUSDT": {
+    "entry_book_sha256": "d882cd4ebabe493bc752d57e6a060b53a5aafc46a2a51ad36ba08fd1506a2ff8",
+    "entry_book_ts": "1796840233409",
+    "entry_mid": 650.945,
+    "entry_price": 650.885429598764,
+    "entry_ts": 1796840248869,
+    "qty": -104.82196043892546
+   },
+   "SQQQUSDT": {
+    "entry_book_sha256": "b4a101d66373909512916c79a56c413c696a5952a495c53ec347efbe896c7c1d",
+    "entry_book_ts": "1796840236385",
+    "entry_mid": 45.555,
+    "entry_price": 45.53356499541491,
+    "entry_ts": 1796840248869,
+    "qty": -549.0455228471002
+   }
+  },
+  "pair": "QQQ/SQQQ",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:TQQQ/SQQQ:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SQQQUSDT": {
+    "entry_book_sha256": "b4a101d66373909512916c79a56c413c696a5952a495c53ec347efbe896c7c1d",
+    "entry_book_ts": "1796840236385",
+    "entry_mid": 45.555,
+    "entry_price": 45.53356499541491,
+    "entry_ts": 1796840248869,
+    "qty": -549.0455228471002
+   },
+   "TQQQUSDT": {
+    "entry_book_sha256": "77573e2223533fc91a9833c03eb37fb406f791bbc916ffec9a3f262f5388e878",
+    "entry_book_ts": "1796840237379",
+    "entry_mid": 48.435,
+    "entry_price": 48.423154879516,
+    "entry_ts": 1796840248869,
+    "qty": -504.36157448573977
+   }
+  },
+  "pair": "TQQQ/SQQQ",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SOXX/SMH:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SMHUSDT": {
+    "entry_book_sha256": "08a5d39bd08d5be494e685644fb0582bcfa7dbdc7a6995ce4b0bcc67178685ef",
+    "entry_book_ts": "1796840234375",
+    "entry_mid": 430.365,
+    "entry_price": 429.5284264212077,
+    "entry_ts": 1796840248869,
+    "qty": -58.20336551016601
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "aa8c0a3e73262d55c52bf6dbfadffac67a2008fcd5e3d1969e71db365b49c01f",
+    "entry_book_ts": "1796840235407",
+    "entry_mid": 133.725,
+    "entry_price": 133.83957525897407,
+    "entry_ts": 1796840248869,
+    "qty": 141.63285432302962
+   }
+  },
+  "pair": "SOXX/SMH",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SOXX/SOXL:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SOXLUSDT": {
+    "entry_book_sha256": "42d1cb90a9870c3c548555614e702d1b8b2c0cd287ef499cad0efc5406d40ce0",
+    "entry_book_ts": "1796840234736",
+    "entry_mid": 34.595,
+    "entry_price": 34.59,
+    "entry_ts": 1796840248869,
+    "qty": -722.7522405319456
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "aa8c0a3e73262d55c52bf6dbfadffac67a2008fcd5e3d1969e71db365b49c01f",
+    "entry_book_ts": "1796840235407",
+    "entry_mid": 133.725,
+    "entry_price": 134.1560379612097,
+    "entry_ts": 1796840248869,
+    "qty": 528.7872014194483
+   }
+  },
+  "pair": "SOXX/SOXL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SOXX/SOXS:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SOXSUSDT": {
+    "entry_book_sha256": "9e645117e837b9fbd77d9c1e1326f3c028494eeef48ee0d646d94a7f1af20a2d",
+    "entry_book_ts": "1796840235086",
+    "entry_mid": 50.3635,
+    "entry_price": 50.39265617421565,
+    "entry_ts": 1796840248869,
+    "qty": 496.1040337618028
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "aa8c0a3e73262d55c52bf6dbfadffac67a2008fcd5e3d1969e71db365b49c01f",
+    "entry_book_ts": "1796840235407",
+    "entry_mid": 133.725,
+    "entry_price": 134.23019981792183,
+    "entry_ts": 1796840248869,
+    "qty": 640.8964645704671
+   }
+  },
+  "pair": "SOXX/SOXS",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SMH/SOXL:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SMHUSDT": {
+    "entry_book_sha256": "08a5d39bd08d5be494e685644fb0582bcfa7dbdc7a6995ce4b0bcc67178685ef",
+    "entry_book_ts": "1796840234375",
+    "entry_mid": 430.365,
+    "entry_price": 432.4963461458035,
+    "entry_ts": 1796840248869,
+    "qty": 174.02493568587943
+   },
+   "SOXLUSDT": {
+    "entry_book_sha256": "42d1cb90a9870c3c548555614e702d1b8b2c0cd287ef499cad0efc5406d40ce0",
+    "entry_book_ts": "1796840234736",
+    "entry_mid": 34.595,
+    "entry_price": 34.59,
+    "entry_ts": 1796840248869,
+    "qty": -722.7522405319456
+   }
+  },
+  "pair": "SMH/SOXL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SMH/SOXS:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SMHUSDT": {
+    "entry_book_sha256": "08a5d39bd08d5be494e685644fb0582bcfa7dbdc7a6995ce4b0bcc67178685ef",
+    "entry_book_ts": "1796840234375",
+    "entry_mid": 430.365,
+    "entry_price": 428.1500303093911,
+    "entry_ts": 1796840248869,
+    "qty": -211.5677467242457
+   },
+   "SOXSUSDT": {
+    "entry_book_sha256": "9e645117e837b9fbd77d9c1e1326f3c028494eeef48ee0d646d94a7f1af20a2d",
+    "entry_book_ts": "1796840235086",
+    "entry_mid": 50.3635,
+    "entry_price": 50.334556001709906,
+    "entry_ts": 1796840248869,
+    "qty": -496.676676737761
+   }
+  },
+  "pair": "SMH/SOXS",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SOXL/SOXS:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SOXLUSDT": {
+    "entry_book_sha256": "42d1cb90a9870c3c548555614e702d1b8b2c0cd287ef499cad0efc5406d40ce0",
+    "entry_book_ts": "1796840234736",
+    "entry_mid": 34.595,
+    "entry_price": 34.59,
+    "entry_ts": 1796840248869,
+    "qty": -778.6089508169249
+   },
+   "SOXSUSDT": {
+    "entry_book_sha256": "9e645117e837b9fbd77d9c1e1326f3c028494eeef48ee0d646d94a7f1af20a2d",
+    "entry_book_ts": "1796840235086",
+    "entry_mid": 50.3635,
+    "entry_price": 50.334556001709906,
+    "entry_ts": 1796840248869,
+    "qty": -496.676676737761
+   }
+  },
+  "pair": "SOXL/SOXS",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:XAU/XAUT:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "XAUTUSDT": {
+    "entry_book_sha256": "24c6242c4f6ba1c7e0eb8570d4b46adf4b1e7e72c44ff6cedaa6403654c37d4b",
+    "entry_book_ts": "1796840238669",
+    "entry_mid": 3757.915,
+    "entry_price": 3758.649650930936,
+    "entry_ts": 1796840248869,
+    "qty": 6.651324896378156
+   },
+   "XAUUSDT": {
+    "entry_book_sha256": "afe9a397638d0f3c5e50ee8e1d3daa3d39f69f8210a13ba1f454e8293c5cc25a",
+    "entry_book_ts": "1796840238989",
+    "entry_mid": 3778.965,
+    "entry_price": 3778.956245582671,
+    "entry_ts": 1796840248869,
+    "qty": -6.3340295073218655
+   }
+  },
+  "pair": "XAU/XAUT",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:XAU/PAXG:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "PAXGUSDT": {
+    "entry_book_sha256": "2872da16b18e095581f2bb8593c9b8615aea6d53facbc269ea092ed4204cf3b3",
+    "entry_book_ts": "1796840233091",
+    "entry_mid": 3753.315,
+    "entry_price": 3753.9548847650085,
+    "entry_ts": 1796840248869,
+    "qty": 6.659643167652229
+   },
+   "XAUUSDT": {
+    "entry_book_sha256": "afe9a397638d0f3c5e50ee8e1d3daa3d39f69f8210a13ba1f454e8293c5cc25a",
+    "entry_book_ts": "1796840238989",
+    "entry_mid": 3778.965,
+    "entry_price": 3778.955902777129,
+    "entry_ts": 1796840248869,
+    "qty": -6.4705679495104045
+   }
+  },
+  "pair": "XAU/PAXG",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:XAUT/PAXG:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "PAXGUSDT": {
+    "entry_book_sha256": "2872da16b18e095581f2bb8593c9b8615aea6d53facbc269ea092ed4204cf3b3",
+    "entry_book_ts": "1796840233091",
+    "entry_mid": 3753.315,
+    "entry_price": 3753.9548847650085,
+    "entry_ts": 1796840248869,
+    "qty": 6.659643167652229
+   },
+   "XAUTUSDT": {
+    "entry_book_sha256": "24c6242c4f6ba1c7e0eb8570d4b46adf4b1e7e72c44ff6cedaa6403654c37d4b",
+    "entry_book_ts": "1796840238669",
+    "entry_mid": 3757.915,
+    "entry_price": 3756.9371327437766,
+    "entry_ts": 1796840248869,
+    "qty": -6.755607347181963
+   }
+  },
+  "pair": "XAUT/PAXG",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:TSLA/TSLL:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "TSLAUSDT": {
+    "entry_book_sha256": "29bdb6fe74ae242dba78e085733ee2f6567c3d881ff492fff899316b84f95296",
+    "entry_book_ts": "1796840237698",
+    "entry_mid": 355.59000000000003,
+    "entry_price": 355.47764050947876,
+    "entry_ts": 1796840248869,
+    "qty": -134.74232351499353
+   },
+   "TSLLUSDT": {
+    "entry_book_sha256": "7d8100097fe19f25d85c41e1628801842e8a1057cf54e5b4a487ff65fcfbeb13",
+    "entry_book_ts": "1796840238029",
+    "entry_mid": 8.2095,
+    "entry_price": 8.276564983013815,
+    "entry_ts": 1796840248869,
+    "qty": 3020.576779292868
+   }
+  },
+  "pair": "TSLA/TSLL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:NVDA/NVDL:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "NVDAUSDT": {
+    "entry_book_sha256": "65eccb4992d00bd4154612a2720326694b967087d5f392f7bb44378bb3c668fc",
+    "entry_book_ts": "1796840232440",
+    "entry_mid": 132.385,
+    "entry_price": 132.34647993615857,
+    "entry_ts": 1796840248869,
+    "qty": -350.12690626588204
+   },
+   "NVDLUSDT": {
+    "entry_book_sha256": "9442206ec8dde38ac1aae88c3ba54f6219d8921ae2df696089cbd845c245f736",
+    "entry_book_ts": "1796840232770",
+    "entry_mid": 10.489,
+    "entry_price": 10.523128423622135,
+    "entry_ts": 1796840248869,
+    "qty": 2375.719367244482
+   }
+  },
+  "pair": "NVDA/NVDL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:AAPL/AAPU:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "AAPLUSDT": {
+    "entry_book_sha256": "5386d115fa2e6c2a1f9d2fa53bc8283c5222c1086de9880fa17ea2e6014d565d",
+    "entry_book_ts": "1796840227957",
+    "entry_mid": 351.15,
+    "entry_price": 350.8930464268423,
+    "entry_ts": 1796840248869,
+    "qty": -132.72599969906832
+   },
+   "AAPUUSDT": {
+    "entry_book_sha256": "c7f8d468e4a9e819ef39b887c383db3b1f700f8a3480bb12edc275d4fdc71667",
+    "entry_book_ts": "1796840228287",
+    "entry_mid": 47.7935,
+    "entry_price": 47.84784096996721,
+    "entry_ts": 1796840248869,
+    "qty": 522.4896148541336
+   }
+  },
+  "pair": "AAPL/AAPU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:MSFT/MSFU:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "MSFTUSDT": {
+    "entry_book_sha256": "0197ff45855c20eb9eb8cec010230faf9fd58571681521964209de60874da72e",
+    "entry_book_ts": "1796840231466",
+    "entry_mid": 458.875,
+    "entry_price": 458.6064385926491,
+    "entry_ts": 1796840248869,
+    "qty": -99.75986844341479
+   },
+   "MSFUUSDT": {
+    "entry_book_sha256": "dd61388b0ef357dd913bf93924076b357071799b401f2021b473272d53e4d2c1",
+    "entry_book_ts": "1796840231789",
+    "entry_mid": 30.2885,
+    "entry_price": 30.458640127877125,
+    "entry_ts": 1796840248869,
+    "qty": 820.7851662136048
+   }
+  },
+  "pair": "MSFT/MSFU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:AMZN/AMZU:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "AMZNUSDT": {
+    "entry_book_sha256": "ce39cdb8043d33ebbd0d8209d9a89fd2c835a4d0759240dccf07973c8e36fcbd",
+    "entry_book_ts": "1796840228605",
+    "entry_mid": 258.525,
+    "entry_price": 258.3468918136084,
+    "entry_ts": 1796840248869,
+    "qty": -174.3067364129768
+   },
+   "AMZUUSDT": {
+    "entry_book_sha256": "6084f9def1af3bb6942d4162b5e52b958c2e82a476e3d82d0ef12e673cfbfa82",
+    "entry_book_ts": "1796840228916",
+    "entry_mid": 34.8605,
+    "entry_price": 35.010795251231414,
+    "entry_ts": 1796840248869,
+    "qty": 714.0654709670066
+   }
+  },
+  "pair": "AMZN/AMZU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:META/METU:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "METAUSDT": {
+    "entry_book_sha256": "6456697a9b0e7bd57baa92c1ed9705f355a2cce94307b83ad76a79739aaa6e1f",
+    "entry_book_ts": "1796840230201",
+    "entry_mid": 648.685,
+    "entry_price": 648.0789470646422,
+    "entry_ts": 1796840248869,
+    "qty": -69.86139884244133
+   },
+   "METUUSDT": {
+    "entry_book_sha256": "ab9731b27f0706a74f400685775ede6bdd059c6e992d33a8adcf4f8a7002288c",
+    "entry_book_ts": "1796840230514",
+    "entry_mid": 23.191499999999998,
+    "entry_price": 23.29712826964604,
+    "entry_ts": 1796840248869,
+    "qty": 1073.093632427334
+   }
+  },
+  "pair": "META/METU",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:GOOGL/GGLL:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "GGLLUSDT": {
+    "entry_book_sha256": "be41298a3b8306bee1984e7c3639028d6740e4bbddd65518fd2d4f22e88119bf",
+    "entry_book_ts": "1796840229533",
+    "entry_mid": 62.535,
+    "entry_price": 63.01839513438373,
+    "entry_ts": 1796840248869,
+    "qty": 396.7095630837423
+   },
+   "GOOGLUSDT": {
+    "entry_book_sha256": "ebb1f57de09cf395dd1923c2b964fef65fb42d8042ec0642e2313daeca11810b",
+    "entry_book_ts": "1796840229852",
+    "entry_mid": 281.46000000000004,
+    "entry_price": 281.3408553117977,
+    "entry_ts": 1796840248869,
+    "qty": -163.03513744997795
+   }
+  },
+  "pair": "GOOGL/GGLL",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:TENCENT/TENCENTHKD:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "TENCENTHKDUSDT": {
+    "entry_book_sha256": "3b44b798acb5e2fae1d0f70e4bd10eac20c59f30d8bf696d7ee1a5edf8ab913a",
+    "entry_book_ts": "1796840236696",
+    "entry_mid": 348.985,
+    "entry_price": 351.58708660122284,
+    "entry_ts": 1796840248869,
+    "qty": 71.1061382875973
+   },
+   "TENCENTUSDT": {
+    "entry_book_sha256": "50017b04dabcd245b23ec4c42a7e2f8d9028e173b13c4fb3aad9889982c82025",
+    "entry_book_ts": "1796840237014",
+    "entry_mid": 44.620000000000005,
+    "entry_price": 44.49739163499535,
+    "entry_ts": 1796840248869,
+    "qty": -436.5317005576339
+   }
+  },
+  "pair": "TENCENT/TENCENTHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:XIAOMI/XIAOMIHKD:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "XIAOMIHKDUSDT": {
+    "entry_book_sha256": "7c9e4d29566cb0d102335ad2aac22adc81b05c8763ae84408e2bc6d1cb2cdc75",
+    "entry_book_ts": "1796840239320",
+    "entry_mid": 24.6985,
+    "entry_price": 24.530690652303992,
+    "entry_ts": 1796840248869,
+    "qty": -1019.1315179155761
+   },
+   "XIAOMIUSDT": {
+    "entry_book_sha256": "4e93c13774f292f60c77b97edcccf96391ac412ea89906137e661105c42c5d21",
+    "entry_book_ts": "1796840239646",
+    "entry_mid": 3.14995,
+    "entry_price": 3.1567029335055072,
+    "entry_ts": 1796840248869,
+    "qty": 6633.313911288004
+   }
+  },
+  "pair": "XIAOMI/XIAOMIHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:MINIMAX/MINIMAXHKD:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "MINIMAXHKDUSDT": {
+    "entry_book_sha256": "9219d754835b0463dd0ba37c4f62e9a6534f83466fef36ac29d3e156e9e6ccd3",
+    "entry_book_ts": "1796840230833",
+    "entry_mid": 181.20999999999998,
+    "entry_price": 182.3462217293369,
+    "entry_ts": 1796840248869,
+    "qty": 137.10182620130405
+   },
+   "MINIMAXUSDT": {
+    "entry_book_sha256": "05722aa2405ff9ce524d9db7986595118853619995d7661bfd5dcf46cf0108d1",
+    "entry_book_ts": "1796840231144",
+    "entry_mid": 23.1435,
+    "entry_price": 23.121093717758743,
+    "entry_ts": 1796840248869,
+    "qty": -975.954512131019
+   }
+  },
+  "pair": "MINIMAX/MINIMAXHKD",
+  "verdict": "UNFAVOURABLE"
+ },
+ {
+  "end_ms": 1797099448869,
+  "hold_days": 3,
+  "id": "1796840248869:SHEIN/SHEINHKD:3",
+  "ledger_ts": 1796840248869,
+  "legs": {
+   "SHEINHKDUSDT": {
+    "entry_book_sha256": "66d34ead58f29c540319f8635d5b645f72c8bb512ed37ef8b0f88917b8ab9bd9",
+    "entry_book_ts": "1796840233735",
+    "entry_mid": 32.15,
+    "entry_price": 32.30390969473153,
+    "entry_ts": 1796840248869,
+    "qty": 773.9001327160493
+   },
+   "SHEINUSDT": {
+    "entry_book_sha256": "4a27addab964cae12e47f6437c92a1ea4a02600c111c8e02f8cd3139ac1861ca",
+    "entry_book_ts": "1796840234068",
+    "entry_mid": 4.108499999999999,
+    "entry_price": 4.088397477789848,
+    "entry_ts": 1796840248869,
+    "qty": -5423.430748094813
    }
   },
   "pair": "SHEIN/SHEINHKD",
