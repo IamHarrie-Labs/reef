@@ -1,42 +1,42 @@
 {
- "generated_utc": "2026-12-11 16:59Z",
+ "generated_utc": "2026-12-12 08:39Z",
  "source": "Chainlink price feeds on Ethereum mainnet, read directly via eth_call",
  "rows": [
   {
    "symbol": "XAUUSDT",
    "reference_feed": "XAU/USD",
    "status": "ok",
-   "bitget_price": 3723.9,
-   "bitget_ts_ms": 1797008373964,
+   "bitget_price": 3727.96,
+   "bitget_ts_ms": 1797064788567,
    "bitget_source": "live_ticker",
-   "onchain_price": 3720.06,
-   "onchain_updated_ms": 1797008339000,
-   "onchain_age_s": 34,
-   "basis_bp": 10.3
+   "onchain_price": 3731.5,
+   "onchain_updated_ms": 1797025931000,
+   "onchain_age_s": 38857,
+   "basis_bp": -9.5
   },
   {
    "symbol": "XAUTUSDT",
    "reference_feed": "XAU/USD",
    "status": "ok",
-   "bitget_price": 3701.73,
-   "bitget_ts_ms": 1797008374120,
+   "bitget_price": 3703.22,
+   "bitget_ts_ms": 1797064788760,
    "bitget_source": "live_ticker",
-   "onchain_price": 3720.06,
-   "onchain_updated_ms": 1797008339000,
-   "onchain_age_s": 34,
-   "basis_bp": -49.3
+   "onchain_price": 3731.5,
+   "onchain_updated_ms": 1797025931000,
+   "onchain_age_s": 38857,
+   "basis_bp": -75.8
   },
   {
    "symbol": "PAXGUSDT",
    "reference_feed": "PAXG/USD",
    "status": "ok",
-   "bitget_price": 3698.47,
-   "bitget_ts_ms": 1797008374265,
+   "bitget_price": 3701.34,
+   "bitget_ts_ms": 1797064788947,
    "bitget_source": "live_ticker",
    "onchain_price": 3694.02893725,
    "onchain_updated_ms": 1797006467000,
-   "onchain_age_s": 1906,
-   "basis_bp": 12.0
+   "onchain_age_s": 58321,
+   "basis_bp": 19.8
   }
  ]
 }

@@ -278907,6 +278907,12 @@
   "pair": "ZHIPU/ZHIPUHKD",
   "status": "missed_exit_window"
  },
+ "1796713307414:ZHIPU/ZHIPUHKD:3": {
+  "execution_type": "shadow",
+  "hold_days": 3,
+  "pair": "ZHIPU/ZHIPUHKD",
+  "status": "missed_exit_window"
+ },
  "1796758055214:AAPL/AAPU:1": {
   "execution_type": "shadow",
   "hold_days": 1,
@@ -282847,6 +282853,1226 @@
      "1796889600000": 3.1165,
      "1796918400000": 3.1101,
      "1796947200000": 3.0758
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "XIAOMI/XIAOMIHKD",
+  "status": "closed"
+ },
+ "1796889050393:ZHIPU/ZHIPUHKD:1": {
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "ZHIPU/ZHIPUHKD",
+  "status": "missed_exit_window"
+ },
+ "1796951898186:AAPL/AAPU:1": {
+  "execution": {
+   "AAPLUSDT": {
+    "entry_book_sha256": "48ef22d3be490d9ae47ea89bd0d5202ba793522bc32812b409881f383c0a9801",
+    "entry_book_ts": "1796951879922",
+    "entry_mid": 341.19,
+    "entry_price": 340.88616980757075,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "84c6c0ef56b785780989ec4d7b6b34f3d7efc78f3c8da54b938b3916309b4a24",
+    "exit_book_ts": "1797064744940",
+    "exit_mid": 340.355,
+    "exit_price": 340.5971219889634,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 55.88952610664149,
+    "qty": -136.68597792350096,
+    "settlement_marks": {
+     "1796976000000": 340.94,
+     "1797004800000": 339.87,
+     "1797033600000": 339.58
+    }
+   },
+   "AAPUUSDT": {
+    "entry_book_sha256": "f2bb9354cbe2af763a19f069f401865e325f2dfd762cd77e6623ff81b602e488",
+    "entry_book_ts": "1796951880171",
+    "entry_mid": 38.287,
+    "entry_price": 38.972091824805055,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "827c41ab74793e1a77d6f909670c52d21854868348038c7313aaec03218ba6cd",
+    "exit_book_ts": "1797064745239",
+    "exit_mid": 38.090999999999994,
+    "exit_price": 37.67084177399691,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 29.499160813592795,
+    "qty": 641.4846837676785,
+    "settlement_marks": {
+     "1796976000000": 38.295,
+     "1797004800000": 38.085,
+     "1797033600000": 37.957
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "AAPL/AAPU",
+  "status": "closed"
+ },
+ "1796951898186:AMZN/AMZU:1": {
+  "execution": {
+   "AMZNUSDT": {
+    "entry_book_sha256": "190b3a8427d2454a756b1323897f5b3de72fb31ec4e6d1257f98d160db4db90c",
+    "entry_book_ts": "1796951880423",
+    "entry_mid": 249.285,
+    "entry_price": 249.0702809184791,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "0bea5a2c343b46136146cf18fddc1a29663393dd652982559914a2f1ab392b93",
+    "exit_book_ts": "1797064745811",
+    "exit_mid": 253.76999999999998,
+    "exit_price": 253.98473105005894,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 54.54501936446074,
+    "qty": -180.7125730676949,
+    "settlement_marks": {
+     "1796976000000": 248.18,
+     "1797004800000": 255.75,
+     "1797033600000": 253.13
+    }
+   },
+   "AMZUUSDT": {
+    "entry_book_sha256": "e193c4cda99582a78c5449df003c42a46db6c0bf8f3f83cb6fe0614260a13230",
+    "entry_book_ts": "1796951880680",
+    "entry_mid": 32.188,
+    "entry_price": 32.497835034540486,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "f5b04b5f2bb420a34292655f4181b0d227f3d1b1ff34cb934fc6178df0dba1a5",
+    "exit_book_ts": "1797064746120",
+    "exit_mid": 33.2315,
+    "exit_price": 32.95831711761077,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.212544350684063,
+    "qty": 769.2820144304575,
+    "settlement_marks": {
+     "1796976000000": 31.94,
+     "1797004800000": 33.815,
+     "1797033600000": 33.122
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "AMZN/AMZU",
+  "status": "closed"
+ },
+ "1796951898186:GOOGL/GGLL:1": {
+  "execution": {
+   "GGLLUSDT": {
+    "entry_book_sha256": "89468a31348d2f408de0dbb6a11d2bdd3fb235819447762bfebcef46c57052b0",
+    "entry_book_ts": "1796951881190",
+    "entry_mid": 57.64,
+    "entry_price": 58.288110480286555,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "75377194ab1e5055c06694f68f5fa7d618b90dcc9553454fa3131af8c31964e1",
+    "exit_book_ts": "1797064746701",
+    "exit_mid": 57.980000000000004,
+    "exit_price": 57.23570268575551,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 29.729170892864943,
+    "qty": 428.90393587994544,
+    "settlement_marks": {
+     "1796976000000": 56.82,
+     "1797004800000": 56.33,
+     "1797033600000": 57.56
+    }
+   },
+   "GOOGLUSDT": {
+    "entry_book_sha256": "67ac9438ff87900b2772f13744f57d969ecf2eea60ba817210f7f5037e3f0c20",
+    "entry_book_ts": "1796951881433",
+    "entry_mid": 270.015,
+    "entry_price": 269.88407461735034,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "029f6525084ca66199532911c27b5a32fabb21958f1f6bc7d1263fbbac145127",
+    "exit_book_ts": "1797064746989",
+    "exit_mid": 271.385,
+    "exit_price": 271.47719411380024,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 55.16179779625279,
+    "qty": -169.82435754205846,
+    "settlement_marks": {
+     "1796976000000": 267.9,
+     "1797004800000": 267.36,
+     "1797033600000": 270.1
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "GOOGL/GGLL",
+  "status": "closed"
+ },
+ "1796951898186:META/METU:1": {
+  "execution": {
+   "METAUSDT": {
+    "entry_book_sha256": "44ba4bf161789816f844db66a782bfc0b78a873a06f095288c5cad0d637d7e79",
+    "entry_book_ts": "1796951881670",
+    "entry_mid": 641.96,
+    "entry_price": 641.1195343284083,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "cefc29cc266b73e4359bdf4957c307b15c33867a25184a069a36cb5b94b4a9a7",
+    "exit_book_ts": "1797064747287",
+    "exit_mid": 690.7550000000001,
+    "exit_price": 691.4920159550175,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 56.50395307663607,
+    "qty": -70.66819667569112,
+    "settlement_marks": {
+     "1796976000000": 640.21,
+     "1797004800000": 680.14,
+     "1797033600000": 689.02
+    }
+   },
+   "METUUSDT": {
+    "entry_book_sha256": "46339506d6e0b52676f56e61f16aed8b45e76991d5a99e1e41b22f50c678b937",
+    "entry_book_ts": "1796951881919",
+    "entry_mid": 22.7095,
+    "entry_price": 22.981538464186677,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "5a5e139d6a7988939c60be8b6268f1938eb9210ce0942e406072e0f7cb4b00d1",
+    "exit_book_ts": "1797064747587",
+    "exit_mid": 26.115000000000002,
+    "exit_price": 25.883018215694715,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 31.893789501535917,
+    "qty": 1087.8296959517656,
+    "settlement_marks": {
+     "1796976000000": 22.631,
+     "1797004800000": 25.392,
+     "1797033600000": 26.033
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "META/METU",
+  "status": "closed"
+ },
+ "1796951898186:MSFT/MSFU:1": {
+  "execution": {
+   "MSFTUSDT": {
+    "entry_book_sha256": "3f2010b61651f078fd90f09d979e6f3fb47fc2ef62d2e09e069ce1345be5db35",
+    "entry_book_ts": "1796951882634",
+    "entry_mid": 439.72,
+    "entry_price": 439.4653869050248,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "7a3fcbd6ec881df72c43052805c71501fe8d3484ae09a5bc43f7dc85175b36bc",
+    "exit_book_ts": "1797064748484",
+    "exit_mid": 442.4,
+    "exit_price": 442.5832527132474,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 55.11446809682722,
+    "qty": -104.14102205043804,
+    "settlement_marks": {
+     "1796976000000": 436.59,
+     "1797004800000": 442.45,
+     "1797033600000": 440.42
+    }
+   },
+   "MSFUUSDT": {
+    "entry_book_sha256": "0ccda3ce639cd30f17d43e5a4c6e7547540c348b7c8b4bbfb94bb6920cf4aa23",
+    "entry_book_ts": "1796951882920",
+    "entry_mid": 26.139,
+    "entry_price": 26.358227088963858,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "9d4531dd2a56d522ad764fec0a55accf8384d6bdef00c448a1af1d90709f3ab6",
+    "exit_book_ts": "1797064748776",
+    "exit_mid": 26.448,
+    "exit_price": 26.10810278061932,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 29.85765868802538,
+    "qty": 948.4704686555893,
+    "settlement_marks": {
+     "1796976000000": 25.806,
+     "1797004800000": 26.492,
+     "1797033600000": 26.262
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "MSFT/MSFU",
+  "status": "closed"
+ },
+ "1796951898186:NVDA/NVDL:1": {
+  "execution": {
+   "NVDAUSDT": {
+    "entry_book_sha256": "482ac0aa391493695ec92a25013f75e2d8d286f30b9b78a088242baa1a30d163",
+    "entry_book_ts": "1796951883393",
+    "entry_mid": 125.305,
+    "entry_price": 125.26684658243407,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "bff061e9bdc06d80a505de980f2b53edec862eba32295505fa4860ac4da73b1e",
+    "exit_book_ts": "1797064749371",
+    "exit_mid": 127.595,
+    "exit_price": 127.61601039908685,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 56.107578732188045,
+    "qty": -369.7863601214641,
+    "settlement_marks": {
+     "1796976000000": 123.9,
+     "1797004800000": 125.68,
+     "1797033600000": 127.95
+    }
+   },
+   "NVDLUSDT": {
+    "entry_book_sha256": "7444c4be6a26161a3ca750d3bfae3cb7f58ce6cf3eb7fab9979320eec383b6d9",
+    "entry_book_ts": "1796951883640",
+    "entry_mid": 9.3565,
+    "entry_price": 9.386544411258114,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "c46178c5475d88cf4e4681666259bce7db202dfd8e8ec246f280abe46ddd3b0e",
+    "exit_book_ts": "1797064749673",
+    "exit_mid": 9.7085,
+    "exit_price": 9.68359381352183,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.474694502975087,
+    "qty": 2663.386961661342,
+    "settlement_marks": {
+     "1796976000000": 9.144,
+     "1797004800000": 9.403,
+     "1797033600000": 9.743
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "NVDA/NVDL",
+  "status": "closed"
+ },
+ "1796951898186:QQQ/NDX100:1": {
+  "execution": {
+   "NDX100USDT": {
+    "entry_book_sha256": "a8433b70e1cc3c628920c9438a290c9746a47c81315ab5bc7ce7ab10b75a3c3c",
+    "entry_book_ts": "1796951883151",
+    "entry_mid": 25825.5,
+    "entry_price": 25842.951338768577,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "56e5a902cc0cb858aa7d48585812b773a5d6a316a96f0e2c598139e2cc4f19f0",
+    "exit_book_ts": "1797064749062",
+    "exit_mid": 26361.5,
+    "exit_price": 26330.414533394924,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.28293780472458,
+    "qty": 0.9673817696857242,
+    "settlement_marks": {
+     "1796976000000": 25746.0,
+     "1797004800000": 26295.0,
+     "1797033600000": 26334.0
+    }
+   },
+   "QQQUSDT": {
+    "entry_book_sha256": "35c804ba780732e67605c651e0fc6ce8f9ef671344fa14415b9a9c37881f7ec4",
+    "entry_book_ts": "1796951884127",
+    "entry_mid": 628.975,
+    "entry_price": 628.8977675643786,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "e768f246444faf75b5ab1525fbb1f0e6fdb54bcba71bc89c5a2f38a150898297",
+    "exit_book_ts": "1797064750261",
+    "exit_mid": 642.935,
+    "exit_price": 642.9704170638931,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 27.44952884591449,
+    "qty": -35.97009131615469,
+    "settlement_marks": {
+     "1796976000000": 627.0,
+     "1797004800000": 640.49,
+     "1797033600000": 641.86
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "QQQ/NDX100",
+  "status": "closed"
+ },
+ "1796951898186:QQQ/SQQQ:1": {
+  "execution": {
+   "QQQUSDT": {
+    "entry_book_sha256": "35c804ba780732e67605c651e0fc6ce8f9ef671344fa14415b9a9c37881f7ec4",
+    "entry_book_ts": "1796951884127",
+    "entry_mid": 628.975,
+    "entry_price": 628.8870503605858,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "e768f246444faf75b5ab1525fbb1f0e6fdb54bcba71bc89c5a2f38a150898297",
+    "exit_book_ts": "1797064750261",
+    "exit_mid": 642.935,
+    "exit_price": 643.009540827097,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 82.81517548549441,
+    "qty": -108.51927226798959,
+    "settlement_marks": {
+     "1796976000000": 627.0,
+     "1797004800000": 640.49,
+     "1797033600000": 641.86
+    }
+   },
+   "SQQQUSDT": {
+    "entry_book_sha256": "6fba980db35c1d6a68942a9b920abd7804a5bd72623317abcffef1059b2c7515",
+    "entry_book_ts": "1796951886364",
+    "entry_mid": 50.285,
+    "entry_price": 50.26453650395695,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "523da81d600d440b920d05beeee9c5b96ef00f0f36ab4e07c04907deb771e044",
+    "exit_book_ts": "1797064752977",
+    "exit_mid": 47.155,
+    "exit_price": 47.16,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 29.07354069492537,
+    "qty": -497.36855721393033,
+    "settlement_marks": {
+     "1796976000000": 50.76,
+     "1797004800000": 47.58,
+     "1797033600000": 47.35
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "QQQ/SQQQ",
+  "status": "closed"
+ },
+ "1796951898186:QQQ/TQQQ:1": {
+  "execution": {
+   "QQQUSDT": {
+    "entry_book_sha256": "35c804ba780732e67605c651e0fc6ce8f9ef671344fa14415b9a9c37881f7ec4",
+    "entry_book_ts": "1796951884127",
+    "entry_mid": 628.975,
+    "entry_price": 628.8869876479737,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "e768f246444faf75b5ab1525fbb1f0e6fdb54bcba71bc89c5a2f38a150898297",
+    "exit_book_ts": "1797064750261",
+    "exit_mid": 642.935,
+    "exit_price": 643.0099305211703,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 83.55844505227236,
+    "qty": -109.49320899966241,
+    "settlement_marks": {
+     "1796976000000": 627.0,
+     "1797004800000": 640.49,
+     "1797033600000": 641.86
+    }
+   },
+   "TQQQUSDT": {
+    "entry_book_sha256": "3b419037ab4610b0a6083706e33668dfeb6c98825a8387252476e7efbee7c60b",
+    "entry_book_ts": "1796951887124",
+    "entry_mid": 43.525000000000006,
+    "entry_price": 43.54248839824144,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "05f2d5c639789e7f20a9a64b53872237de64bd4d95214b6751532819d031131f",
+    "exit_book_ts": "1797064753863",
+    "exit_mid": 46.275000000000006,
+    "exit_price": 46.25484206676538,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.93438171598622,
+    "qty": 574.151843857635,
+    "settlement_marks": {
+     "1796976000000": 43.09,
+     "1797004800000": 45.9,
+     "1797033600000": 46.1
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "QQQ/TQQQ",
+  "status": "closed"
+ },
+ "1796951898186:SHEIN/SHEINHKD:1": {
+  "execution": {
+   "SHEINHKDUSDT": {
+    "entry_book_sha256": "afafd332f8b470d8d0ac82c03d6e18e29eb26e5ad989d6f1285e86eaf08ae82f",
+    "entry_book_ts": "1796951884364",
+    "entry_mid": 33.735,
+    "entry_price": 33.96168910939879,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "dc59f0dd0439e847ae42159e67f3540448d4343ebca555aa92274542430e5d94",
+    "exit_book_ts": "1797064750551",
+    "exit_mid": 34.225,
+    "exit_price": 33.988495477475276,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.011839679700614,
+    "qty": 736.1235749926623,
+    "settlement_marks": {
+     "1796976000000": 34.4,
+     "1797004800000": 34.18,
+     "1797033600000": 34.26
+    }
+   },
+   "SHEINUSDT": {
+    "entry_book_sha256": "df9e9b35d46afd818700328e2b87d097dc473d0f70d9421f327a8730b2907363",
+    "entry_book_ts": "1796951884607",
+    "entry_mid": 4.307,
+    "entry_price": 4.296229467552486,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "e2745729a576370756ce5a543400fbf7737879a4d0cab209012e6be7017a4709",
+    "exit_book_ts": "1797064750855",
+    "exit_mid": 4.3805,
+    "exit_price": 4.41419014622363,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 26.946773072356486,
+    "qty": -5156.04189526039,
+    "settlement_marks": {
+     "1796976000000": 4.417,
+     "1797004800000": 4.377,
+     "1797033600000": 4.384
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SHEIN/SHEINHKD",
+  "status": "closed"
+ },
+ "1796951898186:SMH/SOXL:1": {
+  "execution": {
+   "SMHUSDT": {
+    "entry_book_sha256": "27d490d2fff6cd28957ca397504073bfa8510da2b02f442f62341999d206adca",
+    "entry_book_ts": "1796951884848",
+    "entry_mid": 411.92999999999995,
+    "entry_price": 413.8157191917368,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "f297cb87c477ff6ccec0e71eae7cf21a8d777311d87c1a6f1e88dde5f43f232f",
+    "exit_book_ts": "1797064751164",
+    "exit_mid": 431.435,
+    "exit_price": 428.1473408681623,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 91.835518905748,
+    "qty": 181.7884957629349,
+    "settlement_marks": {
+     "1796976000000": 408.7,
+     "1797004800000": 422.45,
+     "1797033600000": 428.27
+    }
+   },
+   "SOXLUSDT": {
+    "entry_book_sha256": "a49c1eb16be823ac0a309dec48d7d8d3b068a1b9c1a4f2fb984ae7002b651dc7",
+    "entry_book_ts": "1796951885100",
+    "entry_mid": 30.165,
+    "entry_price": 30.154463101774766,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "a45ef66bb4033d3617320cd309d08b7cb2bfb0e2d72fd644652f361eac7b05d2",
+    "exit_book_ts": "1797064751469",
+    "exit_mid": 34.235,
+    "exit_price": 34.248981623472126,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 32.03677238815921,
+    "qty": -829.0646699834163,
+    "settlement_marks": {
+     "1796976000000": 29.1,
+     "1797004800000": 32.84,
+     "1797033600000": 34.0
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SMH/SOXL",
+  "status": "closed"
+ },
+ "1796951898186:SMH/SOXS:1": {
+  "execution": {
+   "SMHUSDT": {
+    "entry_book_sha256": "27d490d2fff6cd28957ca397504073bfa8510da2b02f442f62341999d206adca",
+    "entry_book_ts": "1796951884848",
+    "entry_mid": 411.92999999999995,
+    "entry_price": 413.9220647928915,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "f297cb87c477ff6ccec0e71eae7cf21a8d777311d87c1a6f1e88dde5f43f232f",
+    "exit_book_ts": "1797064751164",
+    "exit_mid": 431.435,
+    "exit_price": 427.6947757346403,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 110.40938094819906,
+    "qty": 218.64538119071221,
+    "settlement_marks": {
+     "1796976000000": 408.7,
+     "1797004800000": 422.45,
+     "1797033600000": 428.27
+    }
+   },
+   "SOXSUSDT": {
+    "entry_book_sha256": "61221f2a99e2b8d8fcb6942f89b378c89533132116fa1cebae3bb16954542684",
+    "entry_book_ts": "1796951885363",
+    "entry_mid": 55.989000000000004,
+    "entry_price": 56.01047208239945,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "cb47be28a317a182b40cfb9a2e69be3e62d9db09ed5d8ce9a08d58cbfd0eb8c7",
+    "exit_book_ts": "1797064751782",
+    "exit_mid": 48.557500000000005,
+    "exit_price": 48.536220521161184,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 27.998342644681898,
+    "qty": 446.3451042373185,
+    "settlement_marks": {
+     "1796976000000": 57.872,
+     "1797004800000": 51.069,
+     "1797033600000": 48.859
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SMH/SOXS",
+  "status": "closed"
+ },
+ "1796951898186:SOXL/SOXS:1": {
+  "execution": {
+   "SOXLUSDT": {
+    "entry_book_sha256": "a49c1eb16be823ac0a309dec48d7d8d3b068a1b9c1a4f2fb984ae7002b651dc7",
+    "entry_book_ts": "1796951885100",
+    "entry_mid": 30.165,
+    "entry_price": 30.154143901688315,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "a45ef66bb4033d3617320cd309d08b7cb2bfb0e2d72fd644652f361eac7b05d2",
+    "exit_book_ts": "1797064751469",
+    "exit_mid": 34.235,
+    "exit_price": 34.24905445754406,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 34.50439694177343,
+    "qty": -892.9265890728115,
+    "settlement_marks": {
+     "1796976000000": 29.1,
+     "1797004800000": 32.84,
+     "1797033600000": 34.0
+    }
+   },
+   "SOXSUSDT": {
+    "entry_book_sha256": "61221f2a99e2b8d8fcb6942f89b378c89533132116fa1cebae3bb16954542684",
+    "entry_book_ts": "1796951885363",
+    "entry_mid": 55.989000000000004,
+    "entry_price": 55.969455795539226,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "cb47be28a317a182b40cfb9a2e69be3e62d9db09ed5d8ce9a08d58cbfd0eb8c7",
+    "exit_book_ts": "1797064751782",
+    "exit_mid": 48.557500000000005,
+    "exit_price": 48.580397675994675,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 28.019707888565858,
+    "qty": -446.6722008398106,
+    "settlement_marks": {
+     "1796976000000": 57.872,
+     "1797004800000": 51.069,
+     "1797033600000": 48.859
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SOXL/SOXS",
+  "status": "closed"
+ },
+ "1796951898186:SOXX/SMH:1": {
+  "execution": {
+   "SMHUSDT": {
+    "entry_book_sha256": "27d490d2fff6cd28957ca397504073bfa8510da2b02f442f62341999d206adca",
+    "entry_book_ts": "1796951884848",
+    "entry_mid": 411.92999999999995,
+    "entry_price": 409.933779647161,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "f297cb87c477ff6ccec0e71eae7cf21a8d777311d87c1a6f1e88dde5f43f232f",
+    "exit_book_ts": "1797064751164",
+    "exit_mid": 431.435,
+    "exit_price": 432.2436287617312,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.816345842508007,
+    "qty": -60.98545970404793,
+    "settlement_marks": {
+     "1796976000000": 408.7,
+     "1797004800000": 422.45,
+     "1797033600000": 428.27
+    }
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "e28b557b30de63915fc00c376c0f7c0b1ec151cf5493bfb718193a3eda0f841a",
+    "entry_book_ts": "1796951885628",
+    "entry_mid": 128.225,
+    "entry_price": 128.32777655654638,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "5118973f011f3fb210bda329d4a8f0e64abbc7d5a753add1ff880fc6d890088c",
+    "exit_book_ts": "1797064752076",
+    "exit_mid": 134.42000000000002,
+    "exit_price": 134.28589741389845,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 23.27206773760895,
+    "qty": 147.6952017625965,
+    "settlement_marks": {
+     "1796976000000": 126.86,
+     "1797004800000": 131.98,
+     "1797033600000": 133.94
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SOXX/SMH",
+  "status": "closed"
+ },
+ "1796951898186:SOXX/SOXL:1": {
+  "execution": {
+   "SOXLUSDT": {
+    "entry_book_sha256": "a49c1eb16be823ac0a309dec48d7d8d3b068a1b9c1a4f2fb984ae7002b651dc7",
+    "entry_book_ts": "1796951885100",
+    "entry_mid": 30.165,
+    "entry_price": 30.154463101774766,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "a45ef66bb4033d3617320cd309d08b7cb2bfb0e2d72fd644652f361eac7b05d2",
+    "exit_book_ts": "1797064751469",
+    "exit_mid": 34.235,
+    "exit_price": 34.248981623472126,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 32.03677238815921,
+    "qty": -829.0646699834163,
+    "settlement_marks": {
+     "1796976000000": 29.1,
+     "1797004800000": 32.84,
+     "1797033600000": 34.0
+    }
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "e28b557b30de63915fc00c376c0f7c0b1ec151cf5493bfb718193a3eda0f841a",
+    "entry_book_ts": "1796951885628",
+    "entry_mid": 128.225,
+    "entry_price": 128.6499683051438,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "5118973f011f3fb210bda329d4a8f0e64abbc7d5a753add1ff880fc6d890088c",
+    "exit_book_ts": "1797064752076",
+    "exit_mid": 134.42000000000002,
+    "exit_price": 134.12191755427153,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 86.95187747699723,
+    "qty": 551.5041889699282,
+    "settlement_marks": {
+     "1796976000000": 126.86,
+     "1797004800000": 131.98,
+     "1797033600000": 133.94
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SOXX/SOXL",
+  "status": "closed"
+ },
+ "1796951898186:SOXX/SOXS:1": {
+  "execution": {
+   "SOXSUSDT": {
+    "entry_book_sha256": "61221f2a99e2b8d8fcb6942f89b378c89533132116fa1cebae3bb16954542684",
+    "entry_book_ts": "1796951885363",
+    "entry_mid": 55.989000000000004,
+    "entry_price": 56.01047208239945,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "cb47be28a317a182b40cfb9a2e69be3e62d9db09ed5d8ce9a08d58cbfd0eb8c7",
+    "exit_book_ts": "1797064751782",
+    "exit_mid": 48.557500000000005,
+    "exit_price": 48.536220521161184,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 27.998342644681898,
+    "qty": 446.3451042373185,
+    "settlement_marks": {
+     "1796976000000": 57.872,
+     "1797004800000": 51.069,
+     "1797033600000": 48.859
+    }
+   },
+   "SOXXUSDT": {
+    "entry_book_sha256": "e28b557b30de63915fc00c376c0f7c0b1ec151cf5493bfb718193a3eda0f841a",
+    "entry_book_ts": "1796951885628",
+    "entry_mid": 128.225,
+    "entry_price": 128.74721583402444,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "5118973f011f3fb210bda329d4a8f0e64abbc7d5a753add1ff880fc6d890088c",
+    "exit_book_ts": "1797064752076",
+    "exit_mid": 134.42000000000002,
+    "exit_price": 134.09928927395822,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 105.36816536204736,
+    "qty": 668.1222900970282,
+    "settlement_marks": {
+     "1796976000000": 126.86,
+     "1797004800000": 131.98,
+     "1797033600000": 133.94
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SOXX/SOXS",
+  "status": "closed"
+ },
+ "1796951898186:SPY/SP500:1": {
+  "execution": {
+   "SP500USDT": {
+    "entry_book_sha256": "a3e85afeaf17d88d89cb87102d50fcc146cb9c52ab3749956e5ddd9d17fc081b",
+    "entry_book_ts": "1796951885884",
+    "entry_mid": 7030.65,
+    "entry_price": 7035.7879710912985,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "ff5c1555687d265db38260982ab20503940db3afacea7b4ecdff9fb0b9636e72",
+    "exit_book_ts": "1797064752381",
+    "exit_mid": 7092.549999999999,
+    "exit_price": 7085.416010893798,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.105804865083506,
+    "qty": 3.553262278897573,
+    "settlement_marks": {
+     "1796976000000": 7007.2,
+     "1797004800000": 7087.2,
+     "1797033600000": 7085.2
+    }
+   },
+   "SPYUSDT": {
+    "entry_book_sha256": "9c6a6cdec1990d069a16e7f65bdcbe4633a7cf203b81d4c687fe9ec831ed57b3",
+    "entry_book_ts": "1796951886132",
+    "entry_mid": 702.215,
+    "entry_price": 702.21,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "c98bb0770c1aae211dd798dbdadb33e29c73bf54950fcded538c8fc7275728ed",
+    "exit_book_ts": "1797064752684",
+    "exit_mid": 709.145,
+    "exit_price": 709.2040506016328,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 25.535377582008742,
+    "qty": -30.153421399298065,
+    "settlement_marks": {
+     "1796976000000": 700.25,
+     "1797004800000": 708.43,
+     "1797033600000": 708.17
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SPY/SP500",
+  "status": "closed"
+ },
+ "1796951898186:SPY/VOO:1": {
+  "execution": {
+   "SPYUSDT": {
+    "entry_book_sha256": "9c6a6cdec1990d069a16e7f65bdcbe4633a7cf203b81d4c687fe9ec831ed57b3",
+    "entry_book_ts": "1796951886132",
+    "entry_mid": 702.215,
+    "entry_price": 702.21,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "c98bb0770c1aae211dd798dbdadb33e29c73bf54950fcded538c8fc7275728ed",
+    "exit_book_ts": "1797064752684",
+    "exit_mid": 709.145,
+    "exit_price": 709.1982752313461,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 22.340066201668385,
+    "qty": -26.380349557851584,
+    "settlement_marks": {
+     "1796976000000": 700.25,
+     "1797004800000": 708.43,
+     "1797033600000": 708.17
+    }
+   },
+   "VOOUSDT": {
+    "entry_book_sha256": "5dfd53729835e6716b821a6bb091de6a68836a34da6a2908b90edae46af1801b",
+    "entry_book_ts": "1796951887888",
+    "entry_mid": 645.885,
+    "entry_price": 655.6868377887496,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "970510f605d9a8be423ab9aeda9ec3a3fa99770ed6a8a133cafafa021d57f89c",
+    "exit_book_ts": "1797064754756",
+    "exit_mid": 651.8050000000001,
+    "exit_price": 647.9204373909013,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 29.822329808601015,
+    "qty": 38.127957676122435,
+    "settlement_marks": {
+     "1796976000000": 644.22,
+     "1797004800000": 651.04,
+     "1797033600000": 650.73
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "SPY/VOO",
+  "status": "closed"
+ },
+ "1796951898186:TENCENT/TENCENTHKD:1": {
+  "execution": {
+   "TENCENTHKDUSDT": {
+    "entry_book_sha256": "4630754e804fe4196ab4d242a04f5ffb5b5a8484011bcd6c21e73c88bb3acfdd",
+    "entry_book_ts": "1796951886637",
+    "entry_mid": 343.46000000000004,
+    "entry_price": 346.2476934199051,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "4df26a23086e74fdf3b6a228dea2a9304093ecbd49f84dcb08dfa71c664dd812",
+    "exit_book_ts": "1797064753268",
+    "exit_mid": 352.05999999999995,
+    "exit_price": 346.48455063172247,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.010261030599708,
+    "qty": 72.20264705036386,
+    "settlement_marks": {
+     "1796976000000": 347.23,
+     "1797004800000": 351.81,
+     "1797033600000": 350.88
+    }
+   },
+   "TENCENTUSDT": {
+    "entry_book_sha256": "f2d61decad444213e53bfc36369beb33de3687303d00a059d620859787b9d286",
+    "entry_book_ts": "1796951886885",
+    "entry_mid": 43.82,
+    "entry_price": 43.71866426458642,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "883b1231297815d197da0acccacd98815509be5228659fac4ba52aa3ff37496e",
+    "exit_book_ts": "1797064753566",
+    "exit_mid": 45.035,
+    "exit_price": 45.10894877135842,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 23.690946143335395,
+    "qty": -444.5116657915194,
+    "settlement_marks": {
+     "1796976000000": 44.38,
+     "1797004800000": 44.98,
+     "1797033600000": 44.96
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "TENCENT/TENCENTHKD",
+  "status": "closed"
+ },
+ "1796951898186:TQQQ/SQQQ:1": {
+  "execution": {
+   "SQQQUSDT": {
+    "entry_book_sha256": "6fba980db35c1d6a68942a9b920abd7804a5bd72623317abcffef1059b2c7515",
+    "entry_book_ts": "1796951886364",
+    "entry_mid": 50.285,
+    "entry_price": 50.26453650395695,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "523da81d600d440b920d05beeee9c5b96ef00f0f36ab4e07c04907deb771e044",
+    "exit_book_ts": "1797064752977",
+    "exit_mid": 47.155,
+    "exit_price": 47.16,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 29.07354069492537,
+    "qty": -497.36855721393033,
+    "settlement_marks": {
+     "1796976000000": 50.76,
+     "1797004800000": 47.58,
+     "1797033600000": 47.35
+    }
+   },
+   "TQQQUSDT": {
+    "entry_book_sha256": "3b419037ab4610b0a6083706e33668dfeb6c98825a8387252476e7efbee7c60b",
+    "entry_book_ts": "1796951887124",
+    "entry_mid": 43.525000000000006,
+    "entry_price": 43.512202935977975,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "05f2d5c639789e7f20a9a64b53872237de64bd4d95214b6751532819d031131f",
+    "exit_book_ts": "1797064753863",
+    "exit_mid": 46.275000000000006,
+    "exit_price": 46.294725529628536,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.245583767462737,
+    "qty": -561.3075420835696,
+    "settlement_marks": {
+     "1796976000000": 43.09,
+     "1797004800000": 45.9,
+     "1797033600000": 46.1
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "TQQQ/SQQQ",
+  "status": "closed"
+ },
+ "1796951898186:TSLA/TSLL:1": {
+  "execution": {
+   "TSLAUSDT": {
+    "entry_book_sha256": "3edb39b6fd7c685071feea6af5fc82fa8d2f66d779749a46f9c6d1a0627b6093",
+    "entry_book_ts": "1796951887377",
+    "entry_mid": 345.945,
+    "entry_price": 345.79314684499235,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "d27187bf684a5f1e9628a4e717cb6839428b4daa5edfe936fc75e47ae57520f3",
+    "exit_book_ts": "1797064754167",
+    "exit_mid": 351.51,
+    "exit_price": 351.55924827097647,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 57.94193018628249,
+    "qty": -138.48075136781412,
+    "settlement_marks": {
+     "1796976000000": 343.19,
+     "1797004800000": 346.03,
+     "1797033600000": 350.52
+    }
+   },
+   "TSLLUSDT": {
+    "entry_book_sha256": "bcea8a8f517bce73313bef799888d6232fc71d89ad1be64c9a200a6df06250e3",
+    "entry_book_ts": "1796951887623",
+    "entry_mid": 7.7585,
+    "entry_price": 7.804241890701305,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "552bc2fdb79d7686ecc1913a3ebef89f3108ceb030b36616da37f960889a5595",
+    "exit_book_ts": "1797064754458",
+    "exit_mid": 8.001000000000001,
+    "exit_price": 7.986589025342995,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.350476965979784,
+    "qty": 3203.386100805936,
+    "settlement_marks": {
+     "1796976000000": 7.632,
+     "1797004800000": 7.764,
+     "1797033600000": 7.946
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "TSLA/TSLL",
+  "status": "closed"
+ },
+ "1796951898186:VOO/SP500:1": {
+  "execution": {
+   "SP500USDT": {
+    "entry_book_sha256": "a3e85afeaf17d88d89cb87102d50fcc146cb9c52ab3749956e5ddd9d17fc081b",
+    "entry_book_ts": "1796951885884",
+    "entry_mid": 7030.65,
+    "entry_price": 7024.966115802833,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "ff5c1555687d265db38260982ab20503940db3afacea7b4ecdff9fb0b9636e72",
+    "exit_book_ts": "1797064752381",
+    "exit_mid": 7092.549999999999,
+    "exit_price": 7102.643795755889,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.16586061485404,
+    "qty": -3.558736026322161,
+    "settlement_marks": {
+     "1796976000000": 7007.2,
+     "1797004800000": 7087.2,
+     "1797033600000": 7085.2
+    }
+   },
+   "VOOUSDT": {
+    "entry_book_sha256": "5dfd53729835e6716b821a6bb091de6a68836a34da6a2908b90edae46af1801b",
+    "entry_book_ts": "1796951887888",
+    "entry_mid": 645.885,
+    "entry_price": 649.5276307156292,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "970510f605d9a8be423ab9aeda9ec3a3fa99770ed6a8a133cafafa021d57f89c",
+    "exit_book_ts": "1797064754756",
+    "exit_mid": 651.8050000000001,
+    "exit_price": 649.6367702421022,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 7.184297018790083,
+    "qty": 9.21656131881627,
+    "settlement_marks": {
+     "1796976000000": 644.22,
+     "1797004800000": 651.04,
+     "1797033600000": 650.73
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "VOO/SP500",
+  "status": "closed"
+ },
+ "1796951898186:XAU/PAXG:1": {
+  "execution": {
+   "PAXGUSDT": {
+    "entry_book_sha256": "094c913f237e97e1e27007ea416241f521857cdee0f5aedbe4c59a79af522273",
+    "entry_book_ts": "1796951883882",
+    "entry_mid": 3647.99,
+    "entry_price": 3647.2174528217097,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "cdb9ee61b9960cdf70fda096632c59e1a53bf52ba4ec19ef109aebfef55e9228",
+    "exit_book_ts": "1797064749962",
+    "exit_mid": 3701.455,
+    "exit_price": 3702.290439836855,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.22650001430215,
+    "qty": -6.854540570554266,
+    "settlement_marks": {
+     "1796961600000": 3629.67,
+     "1796976000000": 3679.35,
+     "1796990400000": 3714.75,
+     "1797004800000": 3670.57,
+     "1797019200000": 3698.54,
+     "1797033600000": 3702.42
+    }
+   },
+   "XAUUSDT": {
+    "entry_book_sha256": "f5dd43b306956c8bf7eae202335bfd3041b48d1f596d2dcc9c172f354fcd858e",
+    "entry_book_ts": "1796951888360",
+    "entry_mid": 3666.745,
+    "entry_price": 3666.9975626644514,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "a468cc73e4ce53b1dac811ceb743a7cafe0978a1949827072c0bd5c11eba119f",
+    "exit_book_ts": "1797064755359",
+    "exit_mid": 3727.795,
+    "exit_price": 3727.6045129182658,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 29.577386947760225,
+    "qty": 6.666436463932247,
+    "settlement_marks": {
+     "1796961600000": 3650.02,
+     "1796976000000": 3703.0,
+     "1796990400000": 3740.64,
+     "1797004800000": 3696.65,
+     "1797019200000": 3724.99,
+     "1797033600000": 3729.21
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "XAU/PAXG",
+  "status": "closed"
+ },
+ "1796951898186:XAU/XAUT:1": {
+  "execution": {
+   "XAUTUSDT": {
+    "entry_book_sha256": "f7556ac237caac997f20ada9cc4992b2dae57e82810276bd7b60ed78d36874e5",
+    "entry_book_ts": "1796951888127",
+    "entry_mid": 3650.6,
+    "entry_price": 3649.7496428755726,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "530a5cdf984e4b4b144bbeefa2e471f89a9d3561d5be273076b4e56d57854156",
+    "exit_book_ts": "1797064755050",
+    "exit_mid": 3703.205,
+    "exit_price": 3703.7162665786345,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.221795858553225,
+    "qty": -6.8497849020413755,
+    "settlement_marks": {
+     "1796961600000": 3630.64,
+     "1796976000000": 3682.48,
+     "1796990400000": 3718.88,
+     "1797004800000": 3674.57,
+     "1797019200000": 3699.93,
+     "1797033600000": 3703.67
+    }
+   },
+   "XAUUSDT": {
+    "entry_book_sha256": "f5dd43b306956c8bf7eae202335bfd3041b48d1f596d2dcc9c172f354fcd858e",
+    "entry_book_ts": "1796951888360",
+    "entry_mid": 3666.745,
+    "entry_price": 3666.9930408220334,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "a468cc73e4ce53b1dac811ceb743a7cafe0978a1949827072c0bd5c11eba119f",
+    "exit_book_ts": "1797064755359",
+    "exit_mid": 3727.795,
+    "exit_price": 3727.606311820976,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 28.960927215926525,
+    "qty": 6.5274952333005,
+    "settlement_marks": {
+     "1796961600000": 3650.02,
+     "1796976000000": 3703.0,
+     "1796990400000": 3740.64,
+     "1797004800000": 3696.65,
+     "1797019200000": 3724.99,
+     "1797033600000": 3729.21
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "XAU/XAUT",
+  "status": "closed"
+ },
+ "1796951898186:XAUT/PAXG:1": {
+  "execution": {
+   "PAXGUSDT": {
+    "entry_book_sha256": "094c913f237e97e1e27007ea416241f521857cdee0f5aedbe4c59a79af522273",
+    "entry_book_ts": "1796951883882",
+    "entry_mid": 3647.99,
+    "entry_price": 3647.2174528217097,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "cdb9ee61b9960cdf70fda096632c59e1a53bf52ba4ec19ef109aebfef55e9228",
+    "exit_book_ts": "1797064749962",
+    "exit_mid": 3701.455,
+    "exit_price": 3702.290439836855,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.22650001430215,
+    "qty": -6.854540570554266,
+    "settlement_marks": {
+     "1796961600000": 3629.67,
+     "1796976000000": 3679.35,
+     "1796990400000": 3714.75,
+     "1797004800000": 3670.57,
+     "1797019200000": 3698.54,
+     "1797033600000": 3702.42
+    }
+   },
+   "XAUTUSDT": {
+    "entry_book_sha256": "f7556ac237caac997f20ada9cc4992b2dae57e82810276bd7b60ed78d36874e5",
+    "entry_book_ts": "1796951888127",
+    "entry_mid": 3650.6,
+    "entry_price": 3651.4350255949903,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "530a5cdf984e4b4b144bbeefa2e471f89a9d3561d5be273076b4e56d57854156",
+    "exit_book_ts": "1797064755050",
+    "exit_mid": 3703.205,
+    "exit_price": 3702.581233034479,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.66203450040437,
+    "qty": 6.949045125381756,
+    "settlement_marks": {
+     "1796961600000": 3630.64,
+     "1796976000000": 3682.48,
+     "1796990400000": 3718.88,
+     "1797004800000": 3674.57,
+     "1797019200000": 3699.93,
+     "1797033600000": 3703.67
+    }
+   }
+  },
+  "execution_type": "shadow",
+  "hold_days": 1,
+  "pair": "XAUT/PAXG",
+  "status": "closed"
+ },
+ "1796951898186:XIAOMI/XIAOMIHKD:1": {
+  "execution": {
+   "XIAOMIHKDUSDT": {
+    "entry_book_sha256": "1633e29f48469c87bd4f0ca225e19e2bc82fb736d5b78a320fae4f9dfa278d18",
+    "entry_book_ts": "1796951888592",
+    "entry_mid": 24.018,
+    "entry_price": 23.87518266654507,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "f81846d2aeb64356f498ef14e368fd14442f84cc49fc2899f95e0b8db451b0ce",
+    "exit_book_ts": "1797064755664",
+    "exit_mid": 24.204500000000003,
+    "exit_price": 24.366982678468187,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 30.30898193667786,
+    "qty": -1047.112407438502,
+    "settlement_marks": {
+     "1796976000000": 24.03,
+     "1797004800000": 24.27,
+     "1797033600000": 24.26
+    }
+   },
+   "XIAOMIUSDT": {
+    "entry_book_sha256": "ddf6254263ae64e3fdc483c75ad45cb5869c99d6120cf8442cf300f5669a370a",
+    "entry_book_ts": "1796951888845",
+    "entry_mid": 3.0766999999999998,
+    "entry_price": 3.110549569736335,
+    "entry_ts": 1796951898186,
+    "exit_book_sha256": "9ef9e3e987588951d6e8d554edc1f47d1e9370f026e7af06ddae1ee6c5a7bbaa",
+    "exit_book_ts": "1797064755966",
+    "exit_mid": 3.0959000000000003,
+    "exit_price": 3.071850679618328,
+    "exit_ts": 1797064765104,
+    "fees_usdt": 25.096083899543707,
+    "qty": 6765.464028894849,
+    "settlement_marks": {
+     "1796976000000": 3.0686,
+     "1797004800000": 3.0988,
+     "1797033600000": 3.0965
     }
    }
   },
